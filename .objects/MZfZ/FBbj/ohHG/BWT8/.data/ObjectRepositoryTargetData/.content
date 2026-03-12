@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KBfeLvN_iki5PBKgOpdDZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/35285701/viewrecord/11440381" CVScreenId="925ec0d6-abb5-4de9-9af8-17b6bfa1bf68" CvTextArea="398, 860, 60, 12" CvTextArgument="End Date :" CvType="Text" DesignTimeRectangle="303, 855, 169, 24" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='End Date :' parentid='OneOffContainer_3' tag='LABEL' type='' class='' check:innerText='End Date :' /&gt;" Guid="b34a9336-9c5b-4c2f-b275-42ede83d91b6" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;kzc8nl6ruw0&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="925ec0d6-abb5-4de9-9af8-17b6bfa1bf68" CvTextArea="292, 790, 100, 18" CvTextArgument="Recurring Fee" CvType="Text" DesignTimeRectangle="293, 789, 1585, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Recurring Fee' parentid='OneOffContainer_3' tag='DIV' type='' class='col-12 px-0' check:innerText='Recurring Fee' /&gt;" Guid="67cfde8e-7d44-4235-b482-67b096d2e3b8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ce81ee76773fdd992e079d64a6a18660.png" xmlns="">0wC3oJyNyY0amJXJ8re2a5A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

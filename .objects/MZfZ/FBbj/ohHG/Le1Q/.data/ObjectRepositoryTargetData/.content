@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FW0avvsLXEKLEPk6aGhhMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/index" CVScreenId="a5780b37-98ae-43c0-89c1-86cd09943ead" CvTextArea="58, 177, 34, 12" CvTextArgument="Home" CvType="Text" DesignTimeRectangle="8, 157, 250, 56" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_home' tag='BUTTON' type='button' class='nav-link nav-link-0' aaname='Home' check:innerText='home&amp;#xA;Home' /&gt;" Guid="acead7d9-28bd-4b7f-a38a-98f8859d0c5b" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;1kgxf5z54sc&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a5780b37-98ae-43c0-89c1-86cd09943ead" CvElementArea="22, 172, 25, 24" CvType="Icon" DesignTimeRectangle="24, 174, 21, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_home' tag='SPAN' type='' class='material-icons text-secondary font-24' aaname='home' check:innerText='home' /&gt;" Guid="fecc1f4d-c591-44ff-9651-b5020a3ddf4e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAYAAADE6YVjAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEDSURBVEhL7ZLNCwFBGIf9ry4uHJxcHRw4KnclIp8HEqJIqS1HdyQpWcoettS++m2txs7O7kytvdinfm0z78fT1iQoAhLui1/wpxLLsuh41+2vCtISLK5qG0q1G/ZXRSQlMV8vqqyXlGzWPsEZ9zIESp6mSaXF9EvgBPeoB+EruRoG5Scjbjkb1NHnh1By0G+UG/a5pV5BH/pFeEp2lzNlBx1umV/QjzkvOIl22FO62+KWyARzmHfzJTk97lReLag4n1CmpyZCP+Ywjz0s3J84FGZjbpFf0C9CWoJXtNdvn7hfXSgS95KgOkssCayzCCX1rWY/SSc4q9RZhJIwiSVKRCJ5A3j5/f3DH1ZHAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ea1c66a08760db6993c97e2e74e3bb0f.png" xmlns="">0JaCVIXz700i94JnkVqQIWg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

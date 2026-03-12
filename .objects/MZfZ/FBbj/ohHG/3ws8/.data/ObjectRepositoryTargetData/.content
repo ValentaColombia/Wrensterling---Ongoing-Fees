@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zc2cq1QfQkK9_KCI5d2vWg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/12143889" CVScreenId="cfd4010d-3bea-4b11-91a0-9f2454d2ac87" CvTextArea="1642, 475, 75, 12" CvTextArgument="Mark as Paid" CvType="Text" DesignTimeRectangle="1643, 474, 74, 15" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Mark as Paid' parentid='id_root_2_2_2' tag='SPAN' type='' class='' check:innerText='Mark as Paid' /&gt;" Guid="3973ae23-79cb-42ea-9205-85692742e94f" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;14e65ua140h&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="37c78f5c533af198055532a1f6ece95e.png" xmlns="">0ZhByALNcVkaaeUilUsZT2A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

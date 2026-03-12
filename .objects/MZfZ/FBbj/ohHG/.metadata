@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Plan Summary  intelliflo office",
+  "Type": "Screen",
+  "Id": "ohHGZq0MxUKpDCLRDbu5mQ",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/ohHGZq0MxUKpDCLRDbu5mQ",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/FBbjzKcFgEOFCAyElm0GSQ",
+  "Created": "2026-02-17T22:45:16.4025241Z",
+  "Updated": "2026-02-17T22:45:16.4025241Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

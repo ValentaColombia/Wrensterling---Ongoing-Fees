@@ -1,0 +1,14 @@
+﻿{
+  "Name": "On-going Fee",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "PDx2GZIfhkeYStURdqA46w",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/PDx2GZIfhkeYStURdqA46w",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/S896QQ0oP0ykrLQqKyUamQ",
+  "Created": "2026-02-24T12:40:49.7516752Z",
+  "Updated": "2026-02-24T12:40:49.7516752Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

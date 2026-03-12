@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Login  intelliflo office",
+  "Type": "Screen",
+  "Id": "gOOB2WfjQU-5G_DErdIi_Q",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/gOOB2WfjQU-5G_DErdIi_Q",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/FBbjzKcFgEOFCAyElm0GSQ",
+  "Created": "2026-02-16T19:08:00.9892083Z",
+  "Updated": "2026-02-16T19:08:00.9892083Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

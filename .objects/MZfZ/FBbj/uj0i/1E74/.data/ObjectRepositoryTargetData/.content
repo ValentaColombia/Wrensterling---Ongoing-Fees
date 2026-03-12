@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oXdW1FCmiUm2RKqYAe1x5w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientsearch" CVScreenId="21fae8ef-e5b0-4028-84f3-e742da2bc087" CvTextArea="73, 298, 75, 11" CvTextArgument="Client Search" CvType="Text" DesignTimeRectangle="8, 296, 236, 18" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_clientsearch' tag='BUTTON' type='button' class='nav-link nav-link-2 current' aaname='Client Search' check:innerText='Client Search' /&gt;" Guid="ea2936a1-e900-492d-83ec-e6fffda7d84a" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client Search | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="21fae8ef-e5b0-4028-84f3-e742da2bc087" CvTextArea="73, 298, 75, 11" CvTextArgument="Client Search" CvType="Text" DesignTimeRectangle="75, 297, 73, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_clientsearch' tag='SPAN' type='' class='nav-link-text' aaname='Client Search' check:innerText='Client Search' /&gt;" Guid="bd9fb4e8-83b6-4f35-9299-92d452528da3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dec47700acf81346d15bf7807e219516.png" xmlns="">0Ynw5i9EKTEi9Anosy0nsJA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

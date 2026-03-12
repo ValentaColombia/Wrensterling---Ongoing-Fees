@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EI9jRMkiF0C_SjmbDWt2eQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/Plan/34964065/ViewLinkedFees/64431848" CVScreenId="891a568e-7517-4270-8c47-235fc785a751" CvElementArea="816, 496, 534, 28" CvType="InputBox" DesignTimeRectangle="815, 499, 536, 25" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='FeeModelId' tag='SELECT' type='' class='width200px form-control ' aaname='Fee Model Name:' /&gt;" Guid="0997690d-a904-443c-9d9e-753164c03808" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;mf7er3pqmhc&amp;quot;:&amp;quot;alive&amp;quot;,&amp;quot;9fcmgm7nwgg&amp;quot;:&amp;quot;unloaded&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Fees | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="891a568e-7517-4270-8c47-235fc785a751" CvTextArea="700, 503, 101, 12" CvTextArgument="Fee Model Name:" CvType="Text" DesignTimeRectangle="551, 499, 264, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl aaname='Fee Model Name:' parentid='FeeContainer' tag='LABEL' type='' class='' check:innerText='Fee Model Name:' /&gt;" Guid="3342dc00-4793-4154-8dd4-4d3dcd92dee5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b54f0bed7363461e11eb247906c5b6e4.png" xmlns="">0Hg08eISdXk65FXcph1cODg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

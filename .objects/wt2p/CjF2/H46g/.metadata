@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Calculator",
+  "Type": "Screen",
+  "Id": "H46gSX8PCkaJzSTm5oyc8Q",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/H46gSX8PCkaJzSTm5oyc8Q",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/CjF2oh9-gU2Fi19DZS1lsQ",
+  "Created": "2026-03-09T03:40:05.3582309Z",
+  "Updated": "2026-03-09T03:40:05.3582309Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

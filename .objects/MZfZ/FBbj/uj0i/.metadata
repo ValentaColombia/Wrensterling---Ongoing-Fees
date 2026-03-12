@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Home  intelliflo office",
+  "Type": "Screen",
+  "Id": "uj0irmdwAkGwxukaPWkBtw",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/uj0irmdwAkGwxukaPWkBtw",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/FBbjzKcFgEOFCAyElm0GSQ",
+  "Created": "2026-02-17T21:33:27.112711Z",
+  "Updated": "2026-02-17T21:33:27.112711Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

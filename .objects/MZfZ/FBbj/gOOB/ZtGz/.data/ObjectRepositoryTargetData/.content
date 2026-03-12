@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KyKvpdpzI06yZZJnYTQiBw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="identity.gb.intelliflo.net/core/identity/account/loginwithtotp" DesignTimeRectangle="1709, 54, 34, 34" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Login | intelliflo office - Google Chrome' role='pane' /&gt;&lt;ctrl name='Authenticator Wants access to this site' role='menu button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Login | intelliflo office - Google Chrome' role='pane' /&gt;&lt;ctrl name='Authenticator Wants access to this site' role='menu button' automationid='' check:text='Authenticator&amp;#xA;Wants access to this site' /&gt;" Guid="8dc3255b-9c0a-4237-931a-b6ced8877e12" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Login | intelliflo office - Google Chrome' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2204ef1c-def1-436e-9958-8d1f3482532a" CvElementArea="1751, 58, 24, 23" CvType="Icon" DesignTimeRectangle="1745, 54, 34, 34" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Login | intelliflo office - Google Chrome' role='pane' /&gt;&lt;ctrl name='Extensions' role='menu button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Login | intelliflo office - Google Chrome' role='pane' /&gt;&lt;ctrl name='Extensions' role='menu button' automationid='' check:text='Extensions' /&gt;" Guid="7a2c782e-4ffc-4ecf-a1d2-12ed5ee2fefa" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEcSURBVFhH7ZU7CoQwEIb3duIDLS20ET2CB7DyDlY+akGvYOM9tPYIwiwJuMXsiv6LhBT5YEAyMfP5YOZFmvLiC7pgxFCMGIoRQzFiKI+IzfNMSZJQlmXy+gkeEQvDkCzLkhFFEU//BSw2DAMFQfARuRN1XfNjLoHFXNelPM+p67pbIfZ6nsePuQQWE29AFLyL2CvuQflLrKoqvnyKUjERbdvy1E+UiS3LQkVRyGLruvL0F4dYmqZQK4HFBNu2yWLjOPLUF4eYCKSVKBWL45inT4HF9n2nsixlIfFZrzjEbNumaZp4+hRY7Hj6pml46ifKfn5RRNt2oWWDdRxHz5HU9z00xH3fl4MfBRZThRFDMWIoRgzFiKEYMRRtxd6isLxfgIKHFQAAAABJRU5ErkJggg==" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="62384ca5db3d8be12d08132fdb574324.png" xmlns="">0IkEKbzVA-k-NKW4KZ3HdCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

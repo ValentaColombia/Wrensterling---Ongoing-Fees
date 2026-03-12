@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8PK0VkwJ90i0B_kt-6476g" Reference="GBfOGppOU0OqkJ-NoyYS_Q/wstI0ojqDkeUzU4CbjIWeg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/ClientFees/35285701/ViewRelatedPlans/11440381" CVScreenId="63caa082-5a26-4081-8fc2-8e728657dad3" CvTextArea="307, 324, 78, 12" CvTextArgument="[inStr_IntellifloNavigateToRelatedPlans_IOBNumber]" CvType="Text" DesignTimeRectangle="293, 316, 185, 31" DesignTimeScaleFactor="1" FuzzySelectorArgument="[&quot;&lt;webctrl id='grid_grdRelatedPlans' tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='first' aaname='' check:innerText='&quot;+ inStr_IntellifloNavigateToRelatedPlans_IOBNumber+&quot;' /&gt;&quot;]" Guid="0f8de564-daea-440e-99fa-0b2975722f49" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;1kr3bj0madz&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Related Plans | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="63caa082-5a26-4081-8fc2-8e728657dad3" CvTextArea="307, 324, 78, 12" CvTextArgument="[inStr_IntellifloNavigateToRelatedPlans_IOBNumber]" CvType="Text" DesignTimeRectangle="308, 323, 77, 15" ElementType="Text" FuzzySelectorArgument="[&quot;&lt;webctrl id='grid_grdRelatedPlans' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='hlColumn' aaname='&quot;+ inStr_IntellifloNavigateToRelatedPlans_IOBNumber +&quot;' check:innerText='&quot;+ inStr_IntellifloNavigateToRelatedPlans_IOBNumber +&quot;' /&gt;&quot;]" Guid="7214ca49-e35e-460b-9492-621f2bbbff24" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="27c6fb825096889e7e91a3f2ae48587f.png" xmlns="">0g835KpD5tUiZqlfnAOnJhQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsVariable="False" Name="inStr_IntellifloNavigateToRelatedPlans_IOBNumber" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ziMm9UBZPEKnYbbOEgAdtg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientDashboard/25005669/dashboard/0" CVScreenId="0ee8f18c-aa64-4ccd-a85a-744a7789c806" CvElementArea="936, 711, 64, 28" CvTextArea="951, 718, 33, 12" CvTextArgument="Close" CvType="Button" DesignTimeRectangle="938, 713, 60, 25" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='                             Close                         ' aria-label='Close' tag='BUTTON' type='button' class='button btn button-enabled' check:innerText='Close' /&gt;" Guid="4e9a305a-0627-459c-a48e-40bf8c96615b" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Adviser Workplace | Clients | Dashboard | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0ee8f18c-aa64-4ccd-a85a-744a7789c806" CvElementArea="936, 711, 64, 28" CvTextArea="951, 718, 33, 12" CvTextArgument="Close" CvType="Button" DesignTimeRectangle="952, 717, 32, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Close' parentid='vulnerability-popup' tag='SPAN' type='' class='' check:innerText='Close' /&gt;" Guid="65276ae5-f8b8-40bb-b32d-4baa2bc91fb9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset Position="TopLeft" X="31" Y="9" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="2b8733f27477dd6c9fd5e0faf9eab81d.png" xmlns="">0IEhXC9DCAUaefIRW2HQ9Mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

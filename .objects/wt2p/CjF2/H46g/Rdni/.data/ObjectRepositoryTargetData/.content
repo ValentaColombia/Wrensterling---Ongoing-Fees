@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OBZRcdAqV0S7to5IUZ-pxg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="2e54ce7b-c9ee-4fcd-8374-753b0a0dabe4" CvElementArea="175, 244, 35, 60" CvTextArea="184, 264, 16, 16" CvTextArgument="=" CvType="Button" DesignTimeRectangle="175, 244, 34, 59" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='121' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='121' check:text='Equals' /&gt;" Guid="3568d5b9-01b4-4d70-9d5f-da96a940f38d" ScopeSelectorArgument="&lt;wnd app='win32calc.exe' cls='CalcFrame' title='Calculator' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6414e5feef41e676ac1c679ac69533c2.png" xmlns="">02-OHQN5J4kyR0YuDjgaoxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

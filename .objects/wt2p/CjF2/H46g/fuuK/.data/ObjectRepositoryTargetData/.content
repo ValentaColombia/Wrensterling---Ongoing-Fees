@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-ZaAYA9AqkGk_qxH84Zxwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="2e54ce7b-c9ee-4fcd-8374-753b0a0dabe4" CvElementArea="135, 275, 35, 29" CvTextArea="147, 285, 11, 10" CvTextArgument="+" CvType="Button" DesignTimeRectangle="136, 276, 34, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='93' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='93' check:text='Add' /&gt;" Guid="26cd4bab-48c6-40e7-b291-69c4288b3ae4" ScopeSelectorArgument="&lt;wnd app='win32calc.exe' cls='CalcFrame' title='Calculator' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0485decc9f2605f329417960592bf1e6.png" xmlns="">0u6aBsDUqx0-HtVFvySz2wQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

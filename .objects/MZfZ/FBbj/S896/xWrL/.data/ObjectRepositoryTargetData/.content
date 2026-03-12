@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KvJx9UnlEE-TZ9W4rtbm7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="37d1ff10-9046-472f-820d-605881de20a2" CvElementArea="474, 545, 336, 28" CvType="InputBox" DesignTimeRectangle="472, 547, 339, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_PercentageOfFee' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15 restrictedKeys' aaname='Default Fee %*' /&gt;" Guid="b947f992-ff74-4e03-a8f4-8e3a8416ddc5" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="303, 547, 169, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='DefaultFeePercentageContainer' tag='LABEL' type='' class='' aaname='Default Fee %' check:innerText='Default Fee %&amp;#xA;*' /&gt;" Guid="1893dd31-5859-44c2-adb9-5f5a16515d29" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c9a66b2db2882bead3a6339a80c8c719.png" xmlns="">0e5V5heQr3UuPOCYu_haaOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

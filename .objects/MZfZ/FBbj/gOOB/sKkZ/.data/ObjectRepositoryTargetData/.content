@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YxLttYdSUUaAmfJCiAy9Cg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="identity.gb.intelliflo.net/core/identity/account/loginwithtotp" CVScreenId="64971e99-e615-421a-99bc-084f3a0469f4" CvTextArea="648, 575, 40, 18" CvTextArgument="Login" CvType="Text" DesignTimeRectangle="413, 564, 540, 40" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='VerifyButton' tag='BUTTON' type='submit' class='btn btn-primary btn-lg btn-block text-white' aaname='                                 Login                                 chevron_right                             ' check:innerText='Login&amp;#xA;chevron_right' /&gt;" Guid="13fc13e0-109f-41d2-b546-e6f35c3136d6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="64971e99-e615-421a-99bc-084f3a0469f4" CvElementArea="412, 564, 543, 41" CvTextArea="648, 575, 40, 18" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="645, 572, 46, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='VerifyButton' tag='SPAN' type='' class='' aaname='Login' check:innerText='Login' /&gt;" Guid="737224a6-59eb-4c86-b627-df567d014c31" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="516069419a2264de29dc97a315794937.png" xmlns="">0qN-Izi2YoEeTdyGdx5dK0A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

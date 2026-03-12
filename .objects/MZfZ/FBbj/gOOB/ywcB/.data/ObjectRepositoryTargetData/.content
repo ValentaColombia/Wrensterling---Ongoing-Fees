@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Q_YE-ssRy0aajqZcp_FPkQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="identity.gb.intelliflo.net/core/identity/account/loginwithtotp" CVScreenId="1f3a1b2a-e46b-4199-84a7-c9b8aebc0abf" CvTextArea="27, 64, 42, 12" CvTextArgument="Intelliflo" CvType="Text" DesignTimeRectangle="28, 64, 41, 14" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;ctrl name='Authenticator' role='document' /&gt;&lt;ctrl name='Intelliflo 384756 cathy.mackell@wrensterling.com - Wren Sterling*' role='push button' /&gt;&lt;ctrl name='Intelliflo' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Authenticator' role='document' /&gt;&lt;ctrl name='Intelliflo 384756 cathy.mackell@wrensterling.com - Wren Sterling*' role='push button' /&gt;&lt;ctrl name='Intelliflo' role='text' automationid='' check:fulltext='Intelliflo' /&gt;" Guid="c4705319-35cb-4c58-9894-2e74081e87b5" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' idx='*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1f3a1b2a-e46b-4199-84a7-c9b8aebc0abf" CvTextArea="118, 15, 97, 15" CvTextArgument="Authenticator" CvType="Text" DesignTimeRectangle="119, 15, 96, 17" ElementType="Text" FullSelectorArgument="&lt;ctrl name='Authenticator' role='document' /&gt;&lt;ctrl name='Authenticator' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Authenticator' role='document' /&gt;&lt;ctrl name='Authenticator' role='text' automationid='' check:fulltext='Authenticator' /&gt;" Guid="6fd6a582-7948-48c3-97fb-36b4aab83388" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="23a5eee035c0538892cfc5989833c015.png" xmlns="">0Rogm8_yuLUqxAD7vfIwy9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

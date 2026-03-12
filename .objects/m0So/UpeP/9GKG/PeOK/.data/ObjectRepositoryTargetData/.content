@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5lZ7QKFJJkeUygZH98KRfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/Plan/36082284/ViewLinkedFees/%C2%A066874825" CVScreenId="7fe3f7fb-7e00-49e7-abb0-8cd313a84ca7" CvTextArea="266, 153, 340, 26" CvTextArgument="A system error occurred" CvType="Text" DesignTimeRectangle="268, 150, 1635, 36" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='contentarea' tag='H1' type='' class='' aaname='A system error occurred' check:innerText='A system error occurred' /&gt;" Guid="797ee921-f51c-4489-93a3-10281ebfe784" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;11iwsgsr359&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9e47e6adb7e10cf8c492ba0d3a83bd19.png" xmlns="">0WE1dYPfv10CnE_zjvCmTxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

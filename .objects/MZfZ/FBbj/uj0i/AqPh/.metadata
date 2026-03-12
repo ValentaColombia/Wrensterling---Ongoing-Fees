@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Primary Ref(1)",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "AqPhnitHL0ytkyaAU2_V6A",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/AqPhnitHL0ytkyaAU2_V6A",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/uj0irmdwAkGwxukaPWkBtw",
+  "Created": "2026-02-17T21:45:19.4355437Z",
+  "Updated": "2026-02-17T21:45:19.4355437Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

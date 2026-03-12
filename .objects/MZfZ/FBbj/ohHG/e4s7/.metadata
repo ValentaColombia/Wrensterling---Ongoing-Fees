@@ -1,0 +1,14 @@
+﻿{
+  "Name": "End Date",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "e4s75NJ9-0qqhTuKzYBWiQ",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/e4s75NJ9-0qqhTuKzYBWiQ",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/ohHGZq0MxUKpDCLRDbu5mQ",
+  "Created": "2026-02-18T21:02:42.826201Z",
+  "Updated": "2026-02-18T21:02:42.826201Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

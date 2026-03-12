@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sls_zGs9DEi23iCDApk1jw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" CvTextArea="920, 645, 66, 12" CvTextArgument="Start Date :" CvType="Text" DesignTimeRectangle="831, 641, 169, 23" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Start Date :' parentid='OneOffContainer_3' tag='LABEL' type='' class='' check:innerText='Start Date :' /&gt;" Guid="08850dcf-79dc-4590-8cd9-790353e032f6" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" CvTextArea="1027, 676, 199, 12" CvTextArgument="Fee replaced by new On-going fee" CvType="Text" DesignTimeRectangle="1028, 671, 312, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Fee replaced by new On-going fee' parentid='OneOffContainer_3' tag='LABEL' type='' class='labelCheckbox io-form-check-label reskincheckboxcontrol23' check:innerText='Fee replaced by new On-going fee' /&gt;" Guid="7aa69dce-276e-4031-ab00-691b1da007eb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f42133e4a27ab97c873c72ded10f445e.png" xmlns="">0mvtw0Lh9LkebOaH8msl9LA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Intelliflo",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ywcBkCwaEkGQTcuRhoZZcw",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/ywcBkCwaEkGQTcuRhoZZcw",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/gOOB2WfjQU-5G_DErdIi_Q",
+  "Created": "2026-02-16T19:39:54.94699Z",
+  "Updated": "2026-02-16T19:39:54.94699Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

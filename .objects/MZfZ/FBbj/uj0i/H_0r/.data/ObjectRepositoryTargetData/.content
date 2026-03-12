@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JFiALn1bUkKvZtI2njSG_Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientsearch" CVScreenId="b0afc447-9fc6-4dc2-89f4-bac5c7f76416" CvElementArea="1779, 449, 101, 31" CvTextArea="1823, 457, 42, 12" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="1780, 452, 98, 26" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='searchSearch' parentid='form_id_root_2_2_2_3_2' tag='A' type='' class='btn btn-primary button btn button-enabled isDefault ' check:innerText='search&amp;#xA;Search' /&gt;" Guid="bb54358b-9a87-4712-8941-f12e4e1447c1" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client Search | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b0afc447-9fc6-4dc2-89f4-bac5c7f76416" CvElementArea="403, 450, 63, 30" CvTextArea="418, 457, 32, 12" CvTextArgument="Clear" CvType="Button" DesignTimeRectangle="405, 452, 59, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Clear' parentid='form_id_root_2_2_2_3_2' tag='A' type='' class='btn btn-light mr-auto ' check:innerText='Clear' /&gt;" Guid="49ba2913-fa3f-4271-8f28-bddc810bf563" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9ba4d730b9c029cbaaf88266b8878ced.png" xmlns="">0CU9hF_nxFEyJBZcyELfT6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

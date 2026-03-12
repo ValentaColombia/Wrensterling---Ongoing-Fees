@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P_1BY_vGcEW7oRMQHrhvqA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="4a532883-0aaa-423b-8256-19b8bfd82b95" CvTextArea="1641, 378, 87, 15" CvTextArgument="Change Status" CvType="Text" DesignTimeRectangle="1636, 373, 235, 24" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Change Status' parentid='id_root_2_2_2' tag='A' type='' class='dropdown-item rounded text-primary py-0 py-md-05 px-10 text-truncate' check:innerText='Change Status' /&gt;" Guid="4d8b4761-c1d4-4a6b-892c-0f0cd810ef84" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4a532883-0aaa-423b-8256-19b8bfd82b95" CvTextArea="1641, 378, 87, 15" CvTextArgument="Change Status" CvType="Text" DesignTimeRectangle="1643, 377, 85, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Change Status' parentid='id_root_2_2_2' tag='SPAN' type='' class='' check:innerText='Change Status' /&gt;" Guid="f1460ad3-1d90-451c-96c1-f0db260ee328" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="de107dc721eb262f929218d221fd521c.png" xmlns="">0mA-kgG8C_keF_2Zu2ScC8w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

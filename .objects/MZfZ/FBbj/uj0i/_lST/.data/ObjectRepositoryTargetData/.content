@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iReTqixxkEevU7N5w9FUdA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientsearch" CVScreenId="b6dab94e-5d2b-42f3-8bbc-7eabf3d5f674" CvElementArea="1826, 597, 50, 27" CvTextArea="1836, 604, 30, 13" CvTextArgument="Open" CvType="Button" DesignTimeRectangle="1828, 599, 46, 24" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='grid_ClientSearchNameGrid' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='hlColumn useAjax btn' aaname='Open' check:innerText='Open' /&gt;" Guid="3d5ba7e4-a0c6-49ac-a606-675e96cae58d" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;16lm6aesd6e&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client Search | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b6dab94e-5d2b-42f3-8bbc-7eabf3d5f674" CvTextArea="1604, 565, 32, 12" CvTextArgument="Email" CvType="Text" DesignTimeRectangle="1598, 561, 198, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='grid_ClientSearchNameGrid' tag='TABLE' /&gt;&lt;webctrl aaname='Email' type='' tag='A' class='sortAvailable sort' check:innerText='Email' /&gt;" Guid="090a4f9b-43dd-4d73-a8d9-acbdf4306bf3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7009ef9d51ea109678e315ca6f356317.png" xmlns="">0TXJiXfc7BE2sLPlV2EXNFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

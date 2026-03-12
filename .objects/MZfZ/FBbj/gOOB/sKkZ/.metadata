@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Login chevron_right",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "sKkZ4HuT6UiB3SNSdg6dLA",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/sKkZ4HuT6UiB3SNSdg6dLA",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/gOOB2WfjQU-5G_DErdIi_Q",
+  "Created": "2026-02-16T19:46:42.7543954Z",
+  "Updated": "2026-02-16T19:46:42.7543954Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

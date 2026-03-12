@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="93DPhrT6lES172sH9izHaw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/plan/25005669/listplansforclient" CVScreenId="ebe809a0-2052-44c1-8f9b-539c427ad172" CvElementArea="332, 410, 162, 26" CvType="InputBox" DesignTimeRectangle="333, 411, 158, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='grid_ClientPlansGrid' tag='TABLE' /&gt;&lt;webctrl id='id_f_PlanList_SequentialRef' type='text' tag='INPUT' class='form-control text-primary textboxcontrol15' placeholder='Filter By' aaname='' /&gt;" Guid="36402ce3-4ea5-499c-8fc1-0f393fb210b0" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;2fgar7uucw0&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Plans | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ebe809a0-2052-44c1-8f9b-539c427ad172" CvTextArea="332, 380, 84, 14" CvTextArgument="Sequential Ref" CvType="Text" DesignTimeRectangle="326, 377, 158, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='grid_ClientPlansGrid' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='sortAvailable sort sortDesc' aaname='Sequential Ref' check:innerText='Sequential Ref' /&gt;" Guid="2d0b42f0-32bd-4141-86d7-bc50339cee17" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e9c714086a93a22f183bdf391b1561bc.png" xmlns="">0VbTmzf4oYEm5hTAztFiS1g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

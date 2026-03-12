@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rrb5MCDLy02XQjlBUS3mbQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="identity.gb.intelliflo.net/core/Identity/Account/Login" CVScreenId="a530e264-847e-4a5a-837e-9ca74a884f8c" CvElementArea="410, 372, 497, 46" CvType="InputBox" DesignTimeRectangle="413, 375, 492, 40" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control' aaname='' /&gt;" Guid="c84cba99-5a39-4e7d-a6b9-3c9f539855bd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a530e264-847e-4a5a-837e-9ca74a884f8c" CvTextArea="412, 346, 72, 15" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="413, 343, 70, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='' check:innerText='Password' /&gt;" Guid="cae4136f-d4fe-4dfb-8353-228b3aac2f20" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0e0f5f989e738e04908403d53399af02.png" xmlns="">0-EAOMo7a-kOnx1zs-0h0ww</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

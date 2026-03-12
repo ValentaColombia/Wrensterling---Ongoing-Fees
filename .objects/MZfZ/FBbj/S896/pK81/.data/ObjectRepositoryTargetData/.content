@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oGmXSTX-GUeNjWDXas7FwQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/plan/25005669/SummaryPlan/73576012" CVScreenId="16b1ffb1-7550-4809-ba43-f0f18f99eeb0" CvElementArea="1235, 936, 60, 28" CvTextArea="1251, 943, 29, 12" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="1237, 938, 56, 25" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='id_root_2_2_12_5' tag='A' type='' class='submit button btn button-enabled ' aaname='Save' check:innerText='Save' /&gt;" Guid="c8e893d8-6e5e-41c2-884f-1d547f424ea0" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Plan Summary | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="16b1ffb1-7550-4809-ba43-f0f18f99eeb0" CvElementArea="1300, 936, 71, 28" CvTextArea="1315, 943, 41, 12" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="1302, 938, 68, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='id_root_2_2_12_6' tag='A' type='' class='submit button btn button-enabled ' aaname='Cancel' check:innerText='Cancel' /&gt;" Guid="63508bf5-7f38-4b2a-8391-305ebd261d92" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bc30e3ba2326401eb4b59b5be11b9f96.png" xmlns="">0gLF043_wCEW1h3HEYySoVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

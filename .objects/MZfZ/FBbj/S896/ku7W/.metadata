@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Save(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ku7Wkp9BMECwMtQaknCoVQ",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/ku7Wkp9BMECwMtQaknCoVQ",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/S896QQ0oP0ykrLQqKyUamQ",
+  "Created": "2026-02-24T12:59:15.4632402Z",
+  "Updated": "2026-02-24T12:59:15.4632402Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

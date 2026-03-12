@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_sO2bZztlkepf0zfOaf77A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientDashboard/25005669/dashboard/0" CVScreenId="f6f7e9ae-91f9-41c2-a1ec-6ce00fd18331" CvTextArea="73, 406, 30, 11" CvTextArgument="Plans" CvType="Text" DesignTimeRectangle="8, 403, 236, 19" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_plans' tag='BUTTON' type='button' class='nav-link nav-link-2' aaname='Plans' check:innerText='Plans' /&gt;" Guid="afc690ac-1501-46f8-8616-5689dd18759a" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Adviser Workplace | Clients | Dashboard | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f6f7e9ae-91f9-41c2-a1ec-6ce00fd18331" CvTextArea="73, 406, 30, 11" CvTextArgument="Plans" CvType="Text" DesignTimeRectangle="75, 405, 27, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_plans' tag='SPAN' type='' class='nav-link-text' aaname='Plans' check:innerText='Plans' /&gt;" Guid="666bd4c1-aeba-485f-9895-0a9c4bee9842" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="20becf948a50088d6da4f56718374013.png" xmlns="">09Mr7Zf8MR0WYdgk9U4klFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

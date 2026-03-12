@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Fee Actions",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "L9-VI2yUXkOXzwKsNImrzg",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/L9-VI2yUXkOXzwKsNImrzg",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/S896QQ0oP0ykrLQqKyUamQ",
+  "Created": "2026-02-24T12:59:59.8292988Z",
+  "Updated": "2026-02-24T12:59:59.8292988Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sxBnIfkj50GZJ0r1Lftfsg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientDashboard/25005669/dashboard/0" CVScreenId="0ee8f18c-aa64-4ccd-a85a-744a7789c806" CvTextArea="546, 399, 170, 18" CvTextArgument="! Vulnerable Client" CvType="Text" DesignTimeRectangle="522, 383, 892, 55" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;webctrl type='' parentid='vulnerability-popup' tag='DIV' class='modal-header bg-danger border-bottom rounded-top' aaname='                                               ' check:innerText='warning&amp;#xA;Vulnerable Client&amp;#xA;close' /&gt;" Guid="f341c14b-24f0-43ff-9410-35793ab33a90" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Adviser Workplace | Clients | Dashboard | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0ee8f18c-aa64-4ccd-a85a-744a7789c806" CvTextArea="546, 399, 170, 18" CvTextArgument="! Vulnerable Client" CvType="Text" DesignTimeRectangle="536, 397, 178, 26" FuzzySelectorArgument="&lt;webctrl type='' parentid='vulnerability-popup' tag='DIV' class='dleLabel d-flex font-20 text-white' aaname='                                          Vulnerable Client                 ' check:innerText='warning&amp;#xA;Vulnerable Client' /&gt;" Guid="f2aee8e4-87c6-4b19-98cb-65082785cce3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2f2b8852af812d2fb33688203fd0d5f3.png" xmlns="">0M_z_Q5-ZUUSHO-oZ8RK8Qg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

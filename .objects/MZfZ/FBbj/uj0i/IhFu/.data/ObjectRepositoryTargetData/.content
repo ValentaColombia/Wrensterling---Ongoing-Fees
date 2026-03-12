@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="B0EbdnrcXUm-WKQF7a-aIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientsearch" CVScreenId="09559cd9-55c1-4a92-b6b4-0354f18a1684" CvElementArea="1527, 339, 341, 28" CvType="InputBox" DesignTimeRectangle="1528, 341, 340, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_pref' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15' aaname='Primary Ref:' /&gt;" Guid="f3335766-32f4-430d-ba30-c0dfb0e8535e" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;2fgar7uucw0&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client Search | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="09559cd9-55c1-4a92-b6b4-0354f18a1684" CvTextArea="1443, 346, 72, 14" CvTextArgument="Primary Ref:" CvType="Text" DesignTimeRectangle="1360, 341, 168, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Primary Ref:' parentid='id_root_2_2_2_3_2_2' tag='LABEL' type='' class='' check:innerText='Primary Ref:' /&gt;" Guid="d6715d69-efa1-45b9-8e63-dd9a3df50d9c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d3d6eecf83a201ca98ec0eac82b8977e.png" xmlns="">0cw13dvpqKEiOCaAouqi3QA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "FeesCharges",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FNAfPhGjVEKfCg84cLO6RQ",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/FNAfPhGjVEKfCg84cLO6RQ",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/ohHGZq0MxUKpDCLRDbu5mQ",
+  "Created": "2026-02-17T22:45:34.4952878Z",
+  "Updated": "2026-02-17T22:45:34.4952878Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

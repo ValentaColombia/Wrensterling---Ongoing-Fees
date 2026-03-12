@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Plans",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "OKYgoqSV90qBei75a3FbNg",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/OKYgoqSV90qBei75a3FbNg",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/ncDprPihlE-8ZUgj51ZPlg",
+  "Created": "2026-02-17T22:31:54.0854888Z",
+  "Updated": "2026-02-17T22:31:54.0854888Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

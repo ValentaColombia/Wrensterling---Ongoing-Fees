@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ix8RVV_xhEOTYTbJLz063Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="identity.gb.intelliflo.net/core/identity/account/login" CVScreenId="5e687c50-5e74-4347-82c9-5c7ed60946e5" CvElementArea="411, 446, 494, 43" CvTextArea="636, 458, 45, 18" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="413, 447, 492, 40" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='btnLogin' tag='BUTTON' type='submit' class='btn btn-primary' aaname='Login' check:innerText='Login' /&gt;" Guid="d469450d-f28d-4dfd-84c2-424785a10a69" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e78c41f3c66caa7384c0c506e3295c67.png" xmlns="">0701RVwlbOkSvr-pxb458sQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

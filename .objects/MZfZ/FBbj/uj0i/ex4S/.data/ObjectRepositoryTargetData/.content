@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QveBtx7AjUC7ycf6p9mNHw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/dashboard/userdashboard" CVScreenId="2f06734c-69b4-4998-8c4f-3f1c4db836c6" CvTextArea="58, 369, 109, 15" CvTextArgument="Adviser Workplace" CvType="Text" DesignTimeRectangle="8, 348, 250, 56" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_adviserworkplace' tag='BUTTON' type='button' class='nav-link nav-link-0' aaname='Adviser Workplace' check:innerText='account_box&amp;#xA;Adviser Workplace' /&gt;" Guid="46dc7bed-b1c6-4173-aa2a-aa028a6e7a53" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Home | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2f06734c-69b4-4998-8c4f-3f1c4db836c6" CvElementArea="23, 365, 22, 22" CvType="Icon" DesignTimeRectangle="24, 366, 21, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='menu_node_adviserworkplace' tag='SPAN' type='' class='material-icons text-secondary font-24' aaname='account_box' check:innerText='account_box' /&gt;" Guid="bee72e2e-dbc5-4303-a8b9-6dfff341c377" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAYAAADE6YVjAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFbSURBVEhLvVXBTsJAEO2/EhPDxZhowi/4DV5MJIoiFpCLB24mRMWILZ4FMcaDJcEP6Ji3yTS700G6WNjkZXZm3+zb1y00SNOUAAyeF8l9ENgbbCoGPGH8N9ewHSe2IuMt+aZOPKIwKg7w0Sf3ykRs5afZlKpX51RpnHoDfejPOeEJo/ca55p9cDOOVjsBSTYCu80zOnkYUPT5YSJyyWGRnBOpqonsXNSpHY8cHnLUJXdtJ4fdFn39LLImDOSoS67tJBORBU1kP2zSdJ44POSoS+7aToDjwZ3TiFxypIjXnTBqvZCO+rcmyjVNxNtJUah3IlU1kYNOi+rDe/P64leNiBx1yfV2snd9SY/vE2ddRqyDp4kw708n7fgldyoN4GkiDMeJFGk8D83jmcwTExkyB88WsffLRGxod+KDlU4wyvgX5s2X3gmw0e+JPEFZueqkbDgi8gRlYStOfgGAK6yz7qNCYwAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2318f58f28fa213daec1b1bbbc0b027.png" xmlns="">09qd2mGYD1UeOboX9QgB4dA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

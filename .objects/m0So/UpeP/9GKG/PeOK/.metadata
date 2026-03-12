@@ -1,0 +1,14 @@
+﻿{
+  "Name": "A system error occurred",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "PeOKcY5GBUeackXrLq3Hcg",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/PeOKcY5GBUeackXrLq3Hcg",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/9GKGO4VuLkOtXLwSw_HQlQ",
+  "Created": "2026-03-06T15:36:46.0750092Z",
+  "Updated": "2026-03-06T15:36:46.0750092Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

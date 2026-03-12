@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Dgbfj2wlgE2YYkqcfMS9AQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/35285701/viewrecord/11440381" CVScreenId="9340bb3d-9d91-4521-a78b-f461fea6925c" CvElementArea="473, 853, 314, 28" CvType="InputBox" DesignTimeRectangle="472, 855, 311, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_EndDate' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15 dp-applied restrictedKeys' aaname='End Date :' /&gt;" Guid="7bed7928-fccd-4283-a244-69cd0adcbc8a" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;kzc8nl6ruw0&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9340bb3d-9d91-4521-a78b-f461fea6925c" CvTextArea="398, 860, 60, 12" CvTextArgument="End Date :" CvType="Text" DesignTimeRectangle="303, 855, 169, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='End Date :' parentid='OneOffContainer_3' tag='LABEL' type='' class='' check:innerText='End Date :' /&gt;" Guid="bcd2917f-322c-4031-b7be-02e2881ef361" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8671c4d199e087af482a788b0283f0b1.png" xmlns="">0jnmcKScfOkuuymFf_QHjmQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

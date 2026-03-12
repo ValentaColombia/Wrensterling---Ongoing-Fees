@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tmDPeqSjBUyGg55TxPf_Hw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="60fac737-0681-490f-aee4-373cd089eb5b" CvElementArea="1531, 298, 337, 29" CvType="InputBox" DesignTimeRectangle="1528, 300, 340, 26" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='AdvisePaymentTypeId' tag='SELECT' type='' class='form-control ' aaname='Payment Type:*' /&gt;" Guid="ad44ccdd-1cec-4ecf-9600-6aa45d065abd" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1360, 300, 168, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Payment Type:' parentid='FeeDetailsTab_2_3' tag='LABEL' type='' class='' check:innerText='Payment Type:&amp;#xA;*' /&gt;" Guid="571c437e-578c-4ae4-99c8-e88c3d0c882c" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dcbe5c1d1c24235bc39189453f2eba00.png" xmlns="">0g3aan8BBtkGkboWv7uRRpQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

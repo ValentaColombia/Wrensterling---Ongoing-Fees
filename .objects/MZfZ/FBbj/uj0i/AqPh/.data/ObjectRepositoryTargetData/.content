@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5-Ywnc5CDEKjm-xkNRCH3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientsearch" DesignTimeRectangle="1360, 372, 196, 24" DesignTimeScaleFactor="1" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='id_Plan_ExcludeDeceased' tag='INPUT' type='checkbox' class='checkbox io-form-check-input' aaname='Exclude deceased clients' /&gt;" Guid="daf7a2ae-12b8-412f-b68b-cddc076a51b7" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client Search | intelliflo office' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c1891e54-f616-4648-8e15-7e03b38af45a" CvTextArea="1443, 346, 72, 14" CvTextArgument="Primary Ref:" CvType="Text" DesignTimeRectangle="1360, 341, 168, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Primary Ref:' parentid='id_root_2_2_2_3_2_2' tag='LABEL' type='' class='' check:innerText='Primary Ref:' /&gt;" Guid="0e72a126-efaa-4b32-8f89-6f286c5a8779" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="223437b63c1009bffafb52f400811012.png" xmlns="">01pQmeTzFxU-_Vvq39VEYJQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

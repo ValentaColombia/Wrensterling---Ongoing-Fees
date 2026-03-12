@@ -1,0 +1,14 @@
+﻿{
+  "Name": "homeHome",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Le1QOzPsNk2z6JFjbsjwmg",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/Le1QOzPsNk2z6JFjbsjwmg",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/ohHGZq0MxUKpDCLRDbu5mQ",
+  "Created": "2026-02-17T23:48:21.8030255Z",
+  "Updated": "2026-02-17T23:48:21.8030255Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

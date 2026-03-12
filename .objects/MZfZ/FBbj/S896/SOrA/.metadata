@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Payment Type",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "SOrAkIkFAEa8FMRBsdRzGA",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/SOrAkIkFAEa8FMRBsdRzGA",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/S896QQ0oP0ykrLQqKyUamQ",
+  "Created": "2026-02-24T12:56:01.0592638Z",
+  "Updated": "2026-02-24T12:56:01.0592638Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

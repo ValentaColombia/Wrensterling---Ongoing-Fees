@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="U3ruT1CaX0GDDHrmxvg52g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://office.gb.intelliflo.net/ui-io/nio/plan/38085920/ViewLinkedFees/71656885" DesignTimeRectangle="293, 364, 1600, 157" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl id='grid_RelateToFeeGrid' tag='TABLE' /&gt;" Guid="81ad8d7a-e811-4d02-abd8-0baf39ee7aba" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;16mrest5r1e&amp;quot;:&amp;quot;alive&amp;quot;,&amp;quot;3gnwzs07dk4&amp;quot;:&amp;quot;unloaded&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Fees | intelliflo office' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1dc9140a8e7fc4c2861519a8ff691185.png" xmlns="">0SdKfBvFmiUaHcbm-RQFXtQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Top Up Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='0' Name='Top Up Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Reference Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='1' Name='Reference Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Reference Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last » Url' ReferenceIdx='2' Name='Reference Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last » Url'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Fee Type - Charging Type Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='3' Name='Fee Type - Charging Type Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Name Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='4' Name='Name Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Fee % Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='5' Name='Fee % Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Total Amount Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='6' Name='Total Amount Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Frequency Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='7' Name='Frequency Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Paid By Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='8' Name='Paid By Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Fee Invoice Date Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='9' Name='Fee Invoice Date Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Status Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='10' Name='Status Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Unlink Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last »' ReferenceIdx='11' Name='Unlink Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last »'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Unlink Rows 1 to 3 of 3&amp;#xA;« First&amp;#xA;‹ Prev&amp;#xA;of 1&amp;#xA;Next ›&amp;#xA;Last » Url' ReferenceIdx='12' Name='Unlink Rows 1 to 3 of 3 « First ‹ Prev of 1 Next › Last » Url'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

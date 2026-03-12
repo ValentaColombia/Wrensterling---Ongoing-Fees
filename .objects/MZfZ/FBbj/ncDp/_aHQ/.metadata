@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sequential Ref",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "_aHQJ7fOm06FVyVBjzP3ng",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/_aHQJ7fOm06FVyVBjzP3ng",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/ncDprPihlE-8ZUgj51ZPlg",
+  "Created": "2026-02-17T22:36:25.656222Z",
+  "Updated": "2026-02-17T22:36:25.656222Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

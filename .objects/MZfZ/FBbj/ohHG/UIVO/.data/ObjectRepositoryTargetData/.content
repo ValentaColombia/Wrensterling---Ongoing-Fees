@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="X6-WwQ2z5EG31H_4caK_Wg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/35285701/viewrecord/11440381" DesignTimeRectangle="831, 855, 197, 24" DesignTimeScaleFactor="1" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='IsFeeEnded' tag='INPUT' type='checkbox' class='checkbox io-form-check-input' aaname='Fee replaced by new On-going fee' /&gt;" Guid="cd0435f5-9de2-49f1-bd97-da06a17ca85f" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;kzc8nl6ruw0&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9340bb3d-9d91-4521-a78b-f461fea6925c" CvTextArea="1027, 859, 199, 12" CvTextArgument="Fee replaced by new On-going fee" CvType="Text" DesignTimeRectangle="1028, 855, 312, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Fee replaced by new On-going fee' parentid='OneOffContainer_3' tag='LABEL' type='' class='labelCheckbox io-form-check-label reskincheckboxcontrol23' check:innerText='Fee replaced by new On-going fee' /&gt;" Guid="73b31d79-cb02-495a-8994-3bf25853a3b8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="619f2459121281cc3ec797d883b5dd23.png" xmlns="">0wQtTg4EfpEaPWe5cUEBBgA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

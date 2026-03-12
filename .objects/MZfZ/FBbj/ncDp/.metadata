@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Adviser Workplace  Clients  Dashboard ",
+  "Type": "Screen",
+  "Id": "ncDprPihlE-8ZUgj51ZPlg",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/ncDprPihlE-8ZUgj51ZPlg",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/FBbjzKcFgEOFCAyElm0GSQ",
+  "Created": "2026-02-17T22:26:49.0068652Z",
+  "Updated": "2026-02-17T22:26:49.0068652Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

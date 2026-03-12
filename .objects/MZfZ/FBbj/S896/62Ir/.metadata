@@ -1,0 +1,14 @@
+﻿{
+  "Name": "IOF14120523",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "62IrtwWvsUmmT8a0NxoNdw",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/62IrtwWvsUmmT8a0NxoNdw",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/S896QQ0oP0ykrLQqKyUamQ",
+  "Created": "2026-02-24T12:49:30.9097561Z",
+  "Updated": "2026-02-24T12:49:30.9097561Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1t8O8cy7r0GfvgNqglYx1g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" CvElementArea="1000, 640, 314, 28" CvType="InputBox" DesignTimeRectangle="1000, 641, 312, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_StartDate' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15 dp-applied restrictedKeys' aaname='Start Date :' /&gt;" Guid="cc278f50-90e5-400c-93e7-c8c993b9eda4" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" CvTextArea="920, 645, 66, 12" CvTextArgument="Start Date :" CvType="Text" DesignTimeRectangle="831, 641, 169, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Start Date :' parentid='OneOffContainer_3' tag='LABEL' type='' class='' check:innerText='Start Date :' /&gt;" Guid="5e840def-380a-4461-bf57-c4c4f1bd2ad9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="806ed486695e56dc180519808f967b53.png" xmlns="">07w419AdyeEiZTwLUZBtalQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

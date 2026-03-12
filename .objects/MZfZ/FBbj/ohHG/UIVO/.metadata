@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Fee replaced by new On-…",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "UIVO1VQOuUGMaZpg5c3_qA",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/UIVO1VQOuUGMaZpg5c3_qA",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/ohHGZq0MxUKpDCLRDbu5mQ",
+  "Created": "2026-02-18T21:03:47.3952074Z",
+  "Updated": "2026-02-18T21:03:47.3952074Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

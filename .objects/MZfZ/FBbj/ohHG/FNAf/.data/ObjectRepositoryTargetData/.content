@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zqL1j6DtQEij_wRVb_abQg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/plan/34963516/SummaryPlan/64432081" CVScreenId="154f8dfa-ff80-43a1-932b-9e01cc0d016a" CvTextArea="698, 244, 81, 14" CvType="AnyWordGroup" DesignTimeRectangle="699, 241, 80, 21" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ux-lib-tbody' parentid='ClientPlanTabsAjax_2_2_17' tag='DIV' type='' /&gt;" Guid="e76bba98-8782-46be-936e-4d09195625e4" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;5knx1wvv3rk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Plan Summary | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="154f8dfa-ff80-43a1-932b-9e01cc0d016a" CvElementArea="283, 236, 78, 31" CvTextArea="293, 244, 57, 15" CvTextArgument="Summary" CvType="Button" DesignTimeRectangle="294, 241, 55, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ux-lib-tbody' parentid='ClientPlanTabsAjax_2_2_17' tag='DIV' type='' aaname='Summary' check:innerText='Summary' /&gt;" Guid="0c5b7d94-afd5-48a2-b051-f5a048d610b8" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="154f8dfa-ff80-43a1-932b-9e01cc0d016a" CvTextArea="796, 244, 73, 12" CvTextArgument="Commission" CvType="Text" DesignTimeRectangle="798, 241, 71, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Commission' class='ux-lib-tbody' parentid='ClientPlanTabsAjax_2_2_17' tag='DIV' type='' check:innerText='Commission' /&gt;" Guid="a09e05eb-e6b9-41ec-9582-d99b568af5a7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="27887d95aa7169882e7d5e7938589538.png" xmlns="">0UaoH3Pfdy0qbXuU6FVeULg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

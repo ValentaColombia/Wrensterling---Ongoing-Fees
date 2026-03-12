@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Client - Fee Details  intelliflo offic",
+  "Type": "Screen",
+  "Id": "S896QQ0oP0ykrLQqKyUamQ",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/S896QQ0oP0ykrLQqKyUamQ",
+  "ParentRef": "GBfOGppOU0OqkJ-NoyYS_Q/FBbjzKcFgEOFCAyElm0GSQ",
+  "Created": "2026-02-18T21:25:26.1753456Z",
+  "Updated": "2026-02-18T21:25:26.1753456Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

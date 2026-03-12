@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="d1fEqSgrS0WyyVmmzDunxg" Reference="GBfOGppOU0OqkJ-NoyYS_Q/RsGIt9YYBEGdwf4NwLMQfQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/plan/25005669/listplansforclient" CVScreenId="f2e1390f-3d1a-4a06-8f28-ba1ed57d44e3" CvTextArea="342, 446, 76, 12" CvTextArgument="[inStr_ItellifloNavigateToPlans_IOBNumber]" CvType="Text" DesignTimeRectangle="343, 445, 75, 15" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="[&quot;&lt;webctrl id='grid_ClientPlansGrid' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='hlColumn' aaname='&quot;+ inStr_ItellifloNavigateToPlans_IOBNumber +&quot;' check:innerText='&quot;+inStr_ItellifloNavigateToPlans_IOBNumber+&quot;' /&gt;&quot;]" Guid="e3efb590-d7c3-44ca-a594-7d4f20b9ab48" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;3hln6z8qwia&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Plans | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="f2e1390f-3d1a-4a06-8f28-ba1ed57d44e3" CvTextArea="332, 380, 84, 14" CvTextArgument="Sequential Ref" CvType="Text" DesignTimeRectangle="326, 377, 158, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='grid_ClientPlansGrid' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='sortAvailable sort sortDesc' aaname='Sequential Ref' check:innerText='Sequential Ref' /&gt;" Guid="e10c0822-7a75-4d87-9956-f8329449128d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b87e04b497d67a86fe6bac3ba4eeee0b.png" xmlns="">098IVgtR-90-gOHoyy_p6SQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="IOB73576012" IsVariable="False" Name="inStr_ItellifloNavigateToPlans_IOBNumber" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

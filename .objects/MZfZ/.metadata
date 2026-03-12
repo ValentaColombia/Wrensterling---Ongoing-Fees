@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Login  intelliflo office",
+  "Type": "App",
+  "Id": "MZfZ8sQp80WnNNIX_06GPA",
+  "Reference": "GBfOGppOU0OqkJ-NoyYS_Q/MZfZ8sQp80WnNNIX_06GPA",
+  "Created": "2026-02-16T19:08:00.5036791Z",
+  "Updated": "2026-02-16T19:08:00.5036791Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

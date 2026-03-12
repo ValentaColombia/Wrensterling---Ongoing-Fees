@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xzrHnPRir0Kz94O1SJ4cbw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="1d41daf4-3857-4657-8f39-4c0334c7d236" CvElementArea="1614, 248, 274, 29" CvType="InputBox" DesignTimeRectangle="1617, 250, 272, 25" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='                                      Fee Actions                              ' parentid='id_root_2_2_2' tag='BUTTON' type='button' class='dropdown-toggle btn btn-block clientactionbar23 btn-secondary actions-button' check:innerText='Fee Actions' /&gt;" Guid="01b69555-928a-485f-b2f5-011c946418e7" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1d41daf4-3857-4657-8f39-4c0334c7d236" CvElementArea="1614, 248, 274, 29" CvType="InputBox" DesignTimeRectangle="1631, 254, 206, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                     Fee Actions                 ' parentid='id_root_2_2_2' tag='DIV' type='' class='w-100 text-truncate text-left' check:innerText='Fee Actions' /&gt;" Guid="949c8f59-a06b-4e2f-bd3b-44d73f3cbbb5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b1e0f1d57f03f210e19e3bb89d7b882b.png" xmlns="">0ZLpF4wyb9UuYyOznpNO6sQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

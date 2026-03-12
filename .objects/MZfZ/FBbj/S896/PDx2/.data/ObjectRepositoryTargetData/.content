@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tmu_H7FKXkGDAtgAkGLi-Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/plan/25005669/SummaryPlan/73576012" CVScreenId="c32a551b-34ed-4a97-b460-a7ace1e511dd" CvElementArea="556, 504, 18, 19" CvType="CheckBox" DesignTimeRectangle="556, 501, 25, 27" DesignTimeScaleFactor="1" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='grid_FeeModelDetailsGrid' tag='TABLE' /&gt;&lt;webctrl type='checkbox' tag='INPUT' class='' aaname='' /&gt;" Guid="dbe5c1b0-ef31-4ff6-9cda-3347bed72a70" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Plan Summary | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c32a551b-34ed-4a97-b460-a7ace1e511dd" CvTextArea="589, 507, 79, 15" CvTextArgument="On-going Fee" CvType="Text" DesignTimeRectangle="591, 506, 76, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='grid_FeeModelDetailsGrid' tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='On-going Fee' check:innerText='On-going Fee' /&gt;" Guid="ad1a9eac-21e2-4ca6-87f9-4d4ac8fdcf38" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="c32a551b-34ed-4a97-b460-a7ace1e511dd" CvTextArea="1008, 507, 25, 12" CvTextArgument="1.00" CvType="Text" DesignTimeRectangle="1009, 506, 44, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='grid_FeeModelDetailsGrid' tag='TABLE' /&gt;&lt;webctrl aaname='1.00' type='' tag='SPAN' class='alignRight d-block' check:innerText='1.00' /&gt;" Guid="2a90e0aa-a9f0-4077-8447-7e15d367d87e" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="c32a551b-34ed-4a97-b460-a7ace1e511dd" CvTextArea="1171, 508, 45, 13" CvTextArgument="Monthly" CvType="Text" DesignTimeRectangle="1172, 508, 80, 13" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='grid_FeeModelDetailsGrid' tag='TABLE' /&gt;&lt;webctrl aaname='Monthly' type='' tag='SPAN' class='form-control text-dark form-control-plaintext readonly ' check:innerText='Monthly' /&gt;" Guid="da03f96d-3402-4c0d-907c-1ff90e6838b6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7ec08b3d56ebd2263ba1e840ee3ebbbe.png" xmlns="">0J9ZCga9BREaubjMRb-MIqg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
