@@ -75,13 +75,6 @@
       },
       {
         "editingStatus": "InProgress",
-        "testCaseId": "4fcde85e-2b5d-47e2-9a62-6316b5557ba8",
-        "testCaseType": "TestCase",
-        "executionTemplateType": "Local",
-        "fileName": "Tests\\ProcessTestCase.xaml"
-      },
-      {
-        "editingStatus": "InProgress",
         "testCaseId": "58beb580-d943-4c34-8a07-f8545644d3b8",
         "testCaseType": "TestCase",
         "executionTemplateType": "Local",
