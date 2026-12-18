@@ -127,13 +127,13 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="_365_Excel_ExtractInfo" sap:VirtualizedContainerService.HintSize="1836,2551" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="_365_Excel_ExtractInfo" sap:VirtualizedContainerService.HintSize="884,3116" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="365 Excel Extract Info" sap:VirtualizedContainerService.HintSize="808,2528" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="365 Excel Extract Info" sap:VirtualizedContainerService.HintSize="808,3093" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <Sequence.Variables>
         <Variable x:TypeArguments="s:String[]" Name="vArr_365ExcelExtractInfo_FilesPaths" />
         <Variable x:TypeArguments="x:String" Name="vStr_ClientID" />
@@ -154,13 +154,13 @@
     .ToArray()]</InArgument>
         </Assign.Value>
       </Assign>
-      <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="774,2157" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[vArr_365ExcelExtractInfo_FilesPaths]">
+      <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="774,2722" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[vArr_365ExcelExtractInfo_FilesPaths]">
         <ui:ForEach.Body>
           <ActivityAction x:TypeArguments="x:String">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:String" Name="currentText" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="740,2020" sap2010:WorkflowViewState.IdRef="Sequence_6">
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="740,2585" sap2010:WorkflowViewState.IdRef="Sequence_6">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -262,10 +262,10 @@
                 </ueab:ExcelProcessScopeX.Body>
               </ueab:ExcelProcessScopeX>
               <ui:MoveFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[inStr_365ExcelExtractInfo_ProcessedPath]" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="706,191" sap2010:WorkflowViewState.IdRef="MoveFile_1" Overwrite="True" Path="[currentText]" />
-              <If Condition="[vArr_365ExcelExtractInfo_FilesPaths.Count &gt; 0]" sap:VirtualizedContainerService.HintSize="586,48" sap2010:WorkflowViewState.IdRef="If_1">
+              <If Condition="[vArr_365ExcelExtractInfo_FilesPaths.Count &gt; 0]" sap:VirtualizedContainerService.HintSize="706,500" sap2010:WorkflowViewState.IdRef="If_1">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
@@ -304,6 +304,7 @@
                   </Sequence>
                 </If.Else>
               </If>
+              <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="706,113" sap2010:WorkflowViewState.IdRef="Delay_1" />
             </Sequence>
           </ActivityAction>
         </ui:ForEach.Body>

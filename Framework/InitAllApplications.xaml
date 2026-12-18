@@ -38,6 +38,7 @@
       <x:String>System.Runtime.Serialization</x:String>
       <x:String>System.Reflection</x:String>
       <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Net</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -86,9 +87,17 @@
       <AssemblyReference>System.Linq.Async</AssemblyReference>
       <AssemblyReference>System.Linq.Expressions</AssemblyReference>
       <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Open applications used in the process and do necessary initialization procedures (e.g., login)." DisplayName="Initialize All Applications" sap:VirtualizedContainerService.HintSize="1853,778.04" sap2010:WorkflowViewState.IdRef="Sequence_9">
+  <Sequence sap2010:Annotation.AnnotationText="Open applications used in the process and do necessary initialization procedures (e.g., login)." DisplayName="Initialize All Applications" sap:VirtualizedContainerService.HintSize="976,806" sap2010:WorkflowViewState.IdRef="Sequence_9">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="vStr_InitAllApp_ItelliFloURL" />
       <Variable x:TypeArguments="x:String" Name="vStr_InitAllApp_ItelliFloAcc" />
@@ -104,43 +113,41 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Log message (Initialize applications)" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;Opening applications...&quot;]" />
-    <Sequence DisplayName="Get Assets" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_10">
+    <Sequence DisplayName="Get Assets" sap:VirtualizedContainerService.HintSize="450,751" sap2010:WorkflowViewState.IdRef="Sequence_10">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aSrt_IntellifloURL" CacheStrategy="None" DisplayName="Get IntelliFlo URL" FolderPath="Wren Sterling/Ongoing Feea" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aSrt_IntellifloURL" CacheStrategy="None" DisplayName="Get IntelliFlo URL" FolderPath="Wren Sterling/Ongoing Fees" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
         <ui:GetRobotAsset.Value>
           <OutArgument x:TypeArguments="x:String">[vStr_InitAllApp_ItelliFloURL]</OutArgument>
         </ui:GetRobotAsset.Value>
       </ui:GetRobotAsset>
-      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="Itelliflo_Credentials" CacheStrategy="None" DisplayName="Get Credential" FolderPath="Wren Sterling/Ongoing Feea" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[vSecStr_InitAllApp_ItelliFloPass]" Username="[vStr_InitAllApp_ItelliFloAcc]" />
-      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aStr_ReceivedPath" CacheStrategy="None" DisplayName="Get Received Path" FolderPath="Wren Sterling/Ongoing Feea" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotAsset_2">
+      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="Itelliflo_Credentials" CacheStrategy="None" DisplayName="Get Credential" FolderPath="Wren Sterling/Ongoing Fees" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[vSecStr_InitAllApp_ItelliFloPass]" Username="[vStr_InitAllApp_ItelliFloAcc]" />
+      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aStr_ReceivedPath" CacheStrategy="None" DisplayName="Get Received Path" FolderPath="Wren Sterling/Ongoing Fees" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotAsset_2">
         <ui:GetRobotAsset.Value>
           <OutArgument x:TypeArguments="x:String">[vStr_InitAllApp_ReceivedPath]</OutArgument>
         </ui:GetRobotAsset.Value>
       </ui:GetRobotAsset>
-      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aStr_ProcessedPath" CacheStrategy="None" DisplayName="Get Processed Path" FolderPath="Wren Sterling/Ongoing Feea" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="GetRobotAsset_3">
+      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aStr_ProcessedPath" CacheStrategy="None" DisplayName="Get Processed Path" FolderPath="Wren Sterling/Ongoing Fees" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="GetRobotAsset_3">
         <ui:GetRobotAsset.Value>
           <OutArgument x:TypeArguments="x:String">[vStr_InitAllApp_ProcessedPath]</OutArgument>
         </ui:GetRobotAsset.Value>
       </ui:GetRobotAsset>
-    </Sequence>
-    <Sequence DisplayName="----------------------SHAREPOIT GET FILE---------------------" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_11">
-      <sap:WorkflowViewStateService.ViewState>
-        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-          <x:Boolean x:Key="IsPinned">False</x:Boolean>
-        </scg:Dictionary>
-      </sap:WorkflowViewStateService.ViewState>
     </Sequence>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="365_Excel_ExtractInfo - Invoke Workflow File (Apps\365\Excel\365_Excel_ExtractInfo.xaml)" sap:VirtualizedContainerService.HintSize="450,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Apps\365\Excel\365_Excel_ExtractInfo.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_365ExcelExtractInfo_ProcessedPath">[vStr_InitAllApp_ProcessedPath]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_365ExcelExtractInfo_ReceivedPath">[vStr_InitAllApp_ReceivedPath]</InArgument>
         <OutArgument x:TypeArguments="x:Boolean" x:Key="outBool_Flag">[vBool_ExcelFlag]</OutArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Excel_ClearDocument - Invoke Workflow File (Apps\365\Excel\Excel_ClearDocument.xaml)" sap:VirtualizedContainerService.HintSize="450,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Apps\365\Excel\Excel_ClearDocument.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelClearDocument_ExcelPath">[in_Config("vStr_ExecutionReportPath").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelClearDocument_ExcelSheet">[in_Config("vStr_ExecutionReportSheet").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Intelliflo_LogIn - Invoke Workflow File (Apps\Intelliflo\Intelliflo_LogIn.xaml)" sap:VirtualizedContainerService.HintSize="450,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Apps\Intelliflo\Intelliflo_LogIn.xaml">

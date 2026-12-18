@@ -1,8 +1,10 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Test" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Test" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
     <x:Property Name="inStr_IntellifloNavigateToRelatedPlans_IOBNumber" Type="InArgument(x:String)" />
     <x:Property Name="inStr_IntellifloNavigateToRelatedPlans_NewOAC" Type="InArgument(x:String)" />
     <x:Property Name="inStr_IntellifloNavigateToRelatedPlans_ClientID" Type="InArgument(x:String)" />
+    <x:Property Name="inStr_IntellifloNavigateToRelatedPlans_ExcelPath" Type="InArgument(x:String)" />
+    <x:Property Name="inStr_IntellifloNavigateToRelatedPlans_ExcelSheet" Type="InArgument(x:String)" />
   </x:Members>
   <VisualBasic.Settings>
     <x:Null />
@@ -53,6 +55,7 @@
       <x:String>UiPath.UIAutomationNext.Contracts</x:String>
       <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
       <x:String>System.Numerics</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -117,7 +120,7 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Test" sap:VirtualizedContainerService.HintSize="1836,6122" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Test" sap:VirtualizedContainerService.HintSize="976,6526" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="vStr_IntelliFloNavigateToRelatedPlans_IOF" />
       <Variable x:TypeArguments="x:String" Name="vStr_IntelliFloNavigateToRelatedPlans_Status" />
@@ -128,20 +131,20 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="Intelliflo Navigate To Related Plans" sap:VirtualizedContainerService.HintSize="717,6099" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="Intelliflo Navigate To Related Plans" sap:VirtualizedContainerService.HintSize="717,6503" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="683,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start Intelliflo Navigate To Related Plans...&quot;]" />
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Client - Fee Details  intelliflo offic" sap:VirtualizedContainerService.HintSize="683,5843" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Client - Fee Details  intelliflo offic" sap:VirtualizedContainerService.HintSize="683,6247" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="649,5603" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="649,6007" sap2010:WorkflowViewState.IdRef="Sequence_3">
               <Sequence.Variables>
                 <Variable x:TypeArguments="sd:DataTable" Name="vDT_IntelliFloNavigateToRelatedPlans_TableInfo" />
                 <Variable x:TypeArguments="x:Int32" Name="vInt_IntelliFloNavigateToRelatedPlans_Flag" />
@@ -194,23 +197,62 @@
                   </uix:VerifyExecutionOptions>
                 </uix:NClick.VerifyOptions>
               </uix:NClick>
-              <uix:NSelectItem DisplayName="Select Item 'Fee Model Name'" sap:VirtualizedContainerService.HintSize="615,189" sap2010:WorkflowViewState.IdRef="NSelectItem_2" Item="Clarity Fee Model - June 2023" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
-                <uix:NSelectItem.Items>
-                  <scg:List x:TypeArguments="x:String" Capacity="2">
-                    <x:String>Select...</x:String>
-                    <x:String>Clarity Fee Model - June 2023</x:String>
-                  </scg:List>
-                </uix:NSelectItem.Items>
-                <uix:NSelectItem.Target>
-                  <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/Plan/34964065/ViewLinkedFees/64431848" CVScreenId="891a568e-7517-4270-8c47-235fc785a751" ContentHash="HiImxSLP6kuyLI4qtjso-g" CvElementArea="816, 496, 534, 28" CvType="InputBox" DesignTimeRectangle="815, 499, 536, 25" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='FeeModelId' tag='SELECT' type='' class='width200px form-control ' aaname='Fee Model Name:' /&gt;" Guid="d461d02f-580b-4409-a2c2-030c5d0f7021" InformativeScreenshot="10309b3c9f1381a139e7d5aafda1f1ff.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/U_9DkpteE0S5zfEzGHNcGw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;mf7er3pqmhc&amp;quot;:&amp;quot;alive&amp;quot;,&amp;quot;9fcmgm7nwgg&amp;quot;:&amp;quot;unloaded&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Fees | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
-                    <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                        <uix:Target CVScreenId="891a568e-7517-4270-8c47-235fc785a751" CvTextArea="700, 503, 101, 12" CvTextArgument="Fee Model Name:" CvType="Text" DesignTimeRectangle="551, 499, 264, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl aaname='Fee Model Name:' parentid='FeeContainer' tag='LABEL' type='' class='' check:innerText='Fee Model Name:' /&gt;" Guid="04c3fcba-da2f-48cf-8847-8331655edfc8" SearchSteps="FuzzySelector, CV" />
+              <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="615,417" sap2010:WorkflowViewState.IdRef="TryCatch_4">
+                <TryCatch.Try>
+                  <uix:NSelectItem DisplayName="Select Item 'Fee Model Name'" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NSelectItem_2" Item="Clarity Fee Model - June 2023" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
+                    <uix:NSelectItem.Items>
+                      <scg:List x:TypeArguments="x:String" Capacity="2">
+                        <x:String>Select...</x:String>
+                        <x:String>Clarity Fee Model - June 2023</x:String>
                       </scg:List>
-                    </uix:TargetAnchorable.Anchors>
-                  </uix:TargetAnchorable>
-                </uix:NSelectItem.Target>
-              </uix:NSelectItem>
+                    </uix:NSelectItem.Items>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/Plan/34964065/ViewLinkedFees/64431848" CVScreenId="891a568e-7517-4270-8c47-235fc785a751" ContentHash="HiImxSLP6kuyLI4qtjso-g" CvElementArea="816, 496, 534, 28" CvType="InputBox" DesignTimeRectangle="815, 499, 536, 25" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='FeeModelId' tag='SELECT' type='' class='width200px form-control ' aaname='Fee Model Name:' /&gt;" Guid="d461d02f-580b-4409-a2c2-030c5d0f7021" InformativeScreenshot="10309b3c9f1381a139e7d5aafda1f1ff.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/U_9DkpteE0S5zfEzGHNcGw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;mf7er3pqmhc&amp;quot;:&amp;quot;alive&amp;quot;,&amp;quot;9fcmgm7nwgg&amp;quot;:&amp;quot;unloaded&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Fees | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="891a568e-7517-4270-8c47-235fc785a751" CvTextArea="700, 503, 101, 12" CvTextArgument="Fee Model Name:" CvType="Text" DesignTimeRectangle="551, 499, 264, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl aaname='Fee Model Name:' parentid='FeeContainer' tag='LABEL' type='' class='' check:innerText='Fee Model Name:' /&gt;" Guid="04c3fcba-da2f-48cf-8847-8331655edfc8" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                </TryCatch.Try>
+                <TryCatch.Catches>
+                  <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ActivityAction x:TypeArguments="s:Exception">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                      </ActivityAction.Argument>
+                      <Sequence sap:VirtualizedContainerService.HintSize="416,354" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="365_Excel_ExecutionReport - Invoke Workflow File (Apps\365\Excel\365_Excel_ExecutionReport.xaml)" sap:VirtualizedContainerService.HintSize="382,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Apps\365\Excel\365_Excel_ExecutionReport.xaml">
+                          <ui:InvokeWorkflowFile.Arguments>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelPath">[inStr_IntellifloNavigateToRelatedPlans_ExcelPath]</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelSheet">[inStr_IntellifloNavigateToRelatedPlans_ExcelSheet]</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Status">Fail</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Comment">No Fees</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ActionRequired">Business Exception</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ClientID">[inStr_IntellifloNavigateToRelatedPlans_ClientID]</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_IOBNumber">[inStr_IntellifloNavigateToRelatedPlans_IOBNumber]</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_NewOAC">[inStr_IntellifloNavigateToRelatedPlans_NewOAC]</InArgument>
+                          </ui:InvokeWorkflowFile.Arguments>
+                        </ui:InvokeWorkflowFile>
+                        <Throw Exception="[New BusinessRuleException(&quot;No Fees&quot;)]" sap:VirtualizedContainerService.HintSize="382,115" sap2010:WorkflowViewState.IdRef="Throw_2" />
+                      </Sequence>
+                    </ActivityAction>
+                  </Catch>
+                </TryCatch.Catches>
+              </TryCatch>
               <uix:NCheck Action="Check" DisplayName="Check/Uncheck 'On-going Fee'" sap:VirtualizedContainerService.HintSize="615,189" sap2010:WorkflowViewState.IdRef="NCheck_1" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
                 <uix:NCheck.Target>
                   <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/plan/25005669/SummaryPlan/73576012" CVScreenId="c32a551b-34ed-4a97-b460-a7ace1e511dd" ContentHash="Oz7oaF83x02Jj0BDyBYhdA" CvElementArea="556, 504, 18, 19" CvType="CheckBox" DesignTimeRectangle="556, 501, 25, 27" DesignTimeScaleFactor="1" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='grid_FeeModelDetailsGrid' tag='TABLE' /&gt;&lt;webctrl type='checkbox' tag='INPUT' class='' aaname='' /&gt;" Guid="540a7279-9055-4348-9062-add04ea07143" InformativeScreenshot="7ec08b3d56ebd2263ba1e840ee3ebbbe.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/NzVyf2ZS-EWCdHHavyraKQ" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Plan Summary | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
@@ -266,13 +308,13 @@
                   <InArgument x:TypeArguments="x:Int32">0</InArgument>
                 </Assign.Value>
               </Assign>
-              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[vDT_IntelliFloNavigateToRelatedPlans_TableInfo]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="615,2026" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[vDT_IntelliFloNavigateToRelatedPlans_TableInfo]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="615,2086" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
                 <ui:ForEachRow.Body>
                   <ActivityAction x:TypeArguments="sd:DataRow">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="581,1830" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="581,1890" sap2010:WorkflowViewState.IdRef="Sequence_7">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -364,7 +406,6 @@
                           </Sequence>
                         </If.Else>
                       </If>
-                      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="547,117" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[vStr_IntelliFloNavigateToRelatedPlans_IOF + &quot; &quot; + vStr_IntelliFloNavigateToRelatedPlans_Frequency + &quot; &quot; + vStr_IntelliFloNavigateToRelatedPlans_Status]" />
                       <If Condition="[vStr_IntelliFloNavigateToRelatedPlans_Status = &quot;Draft&quot; And vStr_IntelliFloNavigateToRelatedPlans_Frequency = &quot;Monthly&quot;]" sap:VirtualizedContainerService.HintSize="547,538" sap2010:WorkflowViewState.IdRef="If_2">
                         <If.Then>
                           <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,279" sap2010:WorkflowViewState.IdRef="Sequence_8">
@@ -394,7 +435,7 @@
                           </Sequence>
                         </If.Else>
                       </If>
-                      <If Condition="[vInt_IntelliFloNavigateToRelatedPlans_Flag &gt; 0]" sap:VirtualizedContainerService.HintSize="547,423" sap2010:WorkflowViewState.IdRef="If_4">
+                      <If Condition="[vInt_IntelliFloNavigateToRelatedPlans_Flag &gt; 0]" sap:VirtualizedContainerService.HintSize="547,600" sap2010:WorkflowViewState.IdRef="If_4">
                         <If.Then>
                           <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_13">
                             <sap:WorkflowViewStateService.ViewState>
@@ -405,12 +446,24 @@
                           </Sequence>
                         </If.Then>
                         <If.Else>
-                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,350" sap2010:WorkflowViewState.IdRef="Sequence_12">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
+                            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="365_Excel_ExecutionReport - Invoke Workflow File (Apps\365\Excel\365_Excel_ExecutionReport.xaml)" sap:VirtualizedContainerService.HintSize="382,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Apps\365\Excel\365_Excel_ExecutionReport.xaml">
+                              <ui:InvokeWorkflowFile.Arguments>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelPath">[inStr_IntellifloNavigateToRelatedPlans_ExcelPath]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelSheet">[inStr_IntellifloNavigateToRelatedPlans_ExcelSheet]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Status">Fail</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Comment">No Draft Items</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ActionRequired">Business Exception</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ClientID">[inStr_IntellifloNavigateToRelatedPlans_ClientID]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_IOBNumber">[inStr_IntellifloNavigateToRelatedPlans_IOBNumber]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_NewOAC">[inStr_IntellifloNavigateToRelatedPlans_NewOAC]</InArgument>
+                              </ui:InvokeWorkflowFile.Arguments>
+                            </ui:InvokeWorkflowFile>
                             <Throw Exception="[new BusinessRuleException(&quot;No Draft Items&quot;)]" sap:VirtualizedContainerService.HintSize="382,113" sap2010:WorkflowViewState.IdRef="Throw_1" />
                           </Sequence>
                         </If.Else>
@@ -421,66 +474,99 @@
               </ui:ForEachRow>
               <uix:NSelectItem DisplayName="Select Item 'Payment Type:*'" sap:VirtualizedContainerService.HintSize="615,189" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="From Provider" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
                 <uix:NSelectItem.Items>
-                  <scg:List x:TypeArguments="x:String" Capacity="8">
+                  <scg:List x:TypeArguments="x:String" Capacity="4">
                     <x:String>Select...</x:String>
-                    <x:String>Cheque</x:String>
-                    <x:String>Debit Card</x:String>
-                    <x:String>Standing Order</x:String>
-                    <x:String>By Provider</x:String>
                     <x:String>From Client</x:String>
                     <x:String>From Platform</x:String>
                     <x:String>From Provider</x:String>
                   </scg:List>
                 </uix:NSelectItem.Items>
                 <uix:NSelectItem.Target>
-                  <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="08ee58d0-1bc1-4045-8623-9abb15eddefc" ContentHash="w01S4ae-pUG8LvyNacKzTg" CvElementArea="1530, 298, 338, 29" CvType="InputBox" DesignTimeRectangle="1528, 300, 340, 26" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='AdvisePaymentTypeId' tag='SELECT' type='' class='form-control ' aaname='Payment Type:*' /&gt;" Guid="ee767407-75cd-4796-89d5-40b2c1e65867" InformativeScreenshot="dcbe5c1d1c24235bc39189453f2eba00.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/FpU1OTvsEUaxI2mrOMCyMA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/31892074/viewrecord/15333143" CVScreenId="93082545-465c-407b-8d7c-3696c7cdb94a" CvElementArea="332, 451, 314, 29" CvType="InputBox" DesignTimeRectangle="331, 452, 316, 26" DesignTimeScaleFactor="1.100000023841858" ElementType="DropDown" FullSelectorArgument="&lt;webctrl id='AdvisePaymentTypeId' tag='SELECT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='AdvisePaymentTypeId' tag='SELECT' type='' class='form-control ' aaname='Payment Type:*' /&gt;" Guid="b29ce8b5-be91-4aaa-b2fb-cc3e24208c1d" ImageBase64="" InformativeScreenshot="b55af83c821513fc7e431cc01e11cb46.png" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;kiqvplgl9kw&amp;quot;:&amp;quot;alive&amp;quot;,&amp;quot;foh8njovebc&amp;quot;:&amp;quot;unloaded&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
                     <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                        <uix:Target DesignTimeRectangle="1360, 300, 168, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Payment Type:' parentid='FeeDetailsTab_2_3' tag='LABEL' type='' class='' check:innerText='Payment Type:&amp;#xA;*' /&gt;" Guid="eaebad01-de8a-49eb-8219-f845346911fe" SearchSteps="FuzzySelector" />
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                        <uix:Target DesignTimeRectangle="331, 429, 316, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Payment Type:' parentid='FeeDetailsTab_2_3' tag='LABEL' type='' class='' check:innerText='Payment Type:&amp;#xA;*' /&gt;" Guid="0955100a-23cc-4f0b-9c3b-4cfb26a16ab7" SearchSteps="FuzzySelector" />
                       </scg:List>
                     </uix:TargetAnchorable.Anchors>
                   </uix:TargetAnchorable>
                 </uix:NSelectItem.Target>
               </uix:NSelectItem>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Default Fee %*'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="615,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Text="[inStr_IntellifloNavigateToRelatedPlans_NewOAC]" Version="V4">
-                <uix:NTypeInto.Target>
-                  <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="37d1ff10-9046-472f-820d-605881de20a2" ContentHash="KvJx9UnlEE-TZ9W4rtbm7A" CvElementArea="474, 545, 336, 28" CvType="InputBox" DesignTimeRectangle="472, 547, 339, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_PercentageOfFee' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15 restrictedKeys' aaname='Default Fee %*' /&gt;" Guid="b947f992-ff74-4e03-a8f4-8e3a8416ddc5" InformativeScreenshot="c9a66b2db2882bead3a6339a80c8c719.png" IsResponsive="True" Reference="GBfOGppOU0OqkJ-NoyYS_Q/xWrLNp0XMUqCmyUPfDumWA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
-                    <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                        <uix:Target DesignTimeRectangle="303, 547, 169, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='DefaultFeePercentageContainer' tag='LABEL' type='' class='' aaname='Default Fee %' check:innerText='Default Fee %&amp;#xA;*' /&gt;" Guid="1893dd31-5859-44c2-adb9-5f5a16515d29" SearchSteps="FuzzySelector" />
-                      </scg:List>
-                    </uix:TargetAnchorable.Anchors>
-                  </uix:TargetAnchorable>
-                </uix:NTypeInto.Target>
-                <uix:NTypeInto.VerifyOptions>
-                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
-                    <uix:VerifyExecutionTypeIntoOptions.Retry>
-                      <InArgument x:TypeArguments="x:Boolean" />
-                    </uix:VerifyExecutionTypeIntoOptions.Retry>
-                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
-                      <InArgument x:TypeArguments="x:Double" />
-                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
-                  </uix:VerifyExecutionTypeIntoOptions>
-                </uix:NTypeInto.VerifyOptions>
-              </uix:NTypeInto>
-              <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" sap:VirtualizedContainerService.HintSize="615,269" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" Version="V4">
-                <uix:NMouseScroll.SearchedElement>
-                  <uix:SearchedElement>
-                    <uix:SearchedElement.Target>
-                      <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" ContentHash="sls_zGs9DEi23iCDApk1jw" CvTextArea="920, 645, 66, 12" CvTextArgument="Start Date :" CvType="Text" DesignTimeRectangle="831, 641, 169, 23" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Start Date :' parentid='OneOffContainer_3' tag='LABEL' type='' class='' check:innerText='Start Date :' /&gt;" Guid="08850dcf-79dc-4590-8cd9-790353e032f6" InformativeScreenshot="f42133e4a27ab97c873c72ded10f445e.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/qn95ckueqEGYBaem2uRAYw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
-                        <uix:TargetAnchorable.Anchors>
-                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                            <uix:Target CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" CvTextArea="1027, 676, 199, 12" CvTextArgument="Fee replaced by new On-going fee" CvType="Text" DesignTimeRectangle="1028, 671, 312, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Fee replaced by new On-going fee' parentid='OneOffContainer_3' tag='LABEL' type='' class='labelCheckbox io-form-check-label reskincheckboxcontrol23' check:innerText='Fee replaced by new On-going fee' /&gt;" Guid="7aa69dce-276e-4031-ab00-691b1da007eb" SearchSteps="FuzzySelector, CV" />
-                          </scg:List>
-                        </uix:TargetAnchorable.Anchors>
-                      </uix:TargetAnchorable>
-                    </uix:SearchedElement.Target>
-                    <uix:SearchedElement.Timeout>
-                      <InArgument x:TypeArguments="x:Double" />
-                    </uix:SearchedElement.Timeout>
-                  </uix:SearchedElement>
-                </uix:NMouseScroll.SearchedElement>
-              </uix:NMouseScroll>
+              <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Type Into 'INPUT  id_PercentageOfF...'" sap:VirtualizedContainerService.HintSize="615,187" sap2010:WorkflowViewState.IdRef="TypeInto_1" SimulateType="True" Text="[inStr_IntellifloNavigateToRelatedPlans_NewOAC]">
+                <ui:TypeInto.Target>
+                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="9135d018-8145-4efb-bedb-5d165c9c4e92" InformativeScreenshot="14c74f6f8bfafb3ba5b6aaecbd40ad0a" Selector="&lt;webctrl id='id_PercentageOfFee' tag='INPUT' /&gt;">
+                    <ui:Target.TimeoutMS>
+                      <InArgument x:TypeArguments="x:Int32" />
+                    </ui:Target.TimeoutMS>
+                    <ui:Target.WaitForReady>
+                      <InArgument x:TypeArguments="ui:WaitForReady" />
+                    </ui:Target.WaitForReady>
+                  </ui:Target>
+                </ui:TypeInto.Target>
+              </ui:TypeInto>
+              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="615,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                <ui:CommentOut.Body>
+                  <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="472,565" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <TryCatch DisplayName="Type Default Fee" sap:VirtualizedContainerService.HintSize="438,505" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <TryCatch.Try>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Default Fee %*'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="334,254" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Text="[inStr_IntellifloNavigateToRelatedPlans_NewOAC]" Version="V4">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="37d1ff10-9046-472f-820d-605881de20a2" ContentHash="KvJx9UnlEE-TZ9W4rtbm7A" CvElementArea="474, 545, 336, 28" CvType="InputBox" DesignTimeRectangle="472, 547, 339, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_PercentageOfFee' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15 restrictedKeys' aaname='Default Fee %*' /&gt;" Guid="b947f992-ff74-4e03-a8f4-8e3a8416ddc5" InformativeScreenshot="c9a66b2db2882bead3a6339a80c8c719.png" IsResponsive="True" Reference="GBfOGppOU0OqkJ-NoyYS_Q/xWrLNp0XMUqCmyUPfDumWA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="303, 547, 169, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='DefaultFeePercentageContainer' tag='LABEL' type='' class='' aaname='Default Fee %' check:innerText='Default Fee %&amp;#xA;*' /&gt;" Guid="1893dd31-5859-44c2-adb9-5f5a16515d29" SearchSteps="FuzzySelector" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                        </uix:NTypeInto>
+                      </TryCatch.Try>
+                      <TryCatch.Catches>
+                        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ActivityAction x:TypeArguments="s:Exception">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                            </ActivityAction.Argument>
+                          </ActivityAction>
+                        </Catch>
+                      </TryCatch.Catches>
+                    </TryCatch>
+                  </Sequence>
+                </ui:CommentOut.Body>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:CommentOut>
+              <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" sap:VirtualizedContainerService.HintSize="615,169" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" Version="V4" />
               <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Start Date'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="615,286" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Text="[DateTime.Now.ToString(&quot;dd/MM/yyyy&quot;)]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="c59b6ec0-927c-4612-bd90-367c42624977" ContentHash="1t8O8cy7r0GfvgNqglYx1g" CvElementArea="1000, 640, 314, 28" CvType="InputBox" DesignTimeRectangle="1000, 641, 312, 25" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id_StartDate' tag='INPUT' type='text' class='form-control text-primary textboxcontrol15 dp-applied restrictedKeys' aaname='Start Date :' /&gt;" Guid="cc278f50-90e5-400c-93e7-c8c993b9eda4" InformativeScreenshot="806ed486695e56dc180519808f967b53.png" IsResponsive="True" Reference="GBfOGppOU0OqkJ-NoyYS_Q/jrpmsFmyzEq8FVlbRsS3qA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
@@ -523,48 +609,64 @@
                   </uix:VerifyExecutionOptions>
                 </uix:NClick.VerifyOptions>
               </uix:NClick>
-              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Fee Actions'" sap:VirtualizedContainerService.HintSize="615,225" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
-                <uix:NClick.Target>
-                  <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="1d41daf4-3857-4657-8f39-4c0334c7d236" ContentHash="xzrHnPRir0Kz94O1SJ4cbw" CvElementArea="1614, 248, 274, 29" CvType="InputBox" DesignTimeRectangle="1617, 250, 272, 25" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='                                      Fee Actions                              ' parentid='id_root_2_2_2' tag='BUTTON' type='button' class='dropdown-toggle btn btn-block clientactionbar23 btn-secondary actions-button' check:innerText='Fee Actions' /&gt;" Guid="01b69555-928a-485f-b2f5-011c946418e7" InformativeScreenshot="b1e0f1d57f03f210e19e3bb89d7b882b.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/L9-VI2yUXkOXzwKsNImrzg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
-                    <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                        <uix:Target CVScreenId="1d41daf4-3857-4657-8f39-4c0334c7d236" CvElementArea="1614, 248, 274, 29" CvType="InputBox" DesignTimeRectangle="1631, 254, 206, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                     Fee Actions                 ' parentid='id_root_2_2_2' tag='DIV' type='' class='w-100 text-truncate text-left' check:innerText='Fee Actions' /&gt;" Guid="949c8f59-a06b-4e2f-bd3b-44d73f3cbbb5" SearchSteps="FuzzySelector, CV" />
-                      </scg:List>
-                    </uix:TargetAnchorable.Anchors>
-                  </uix:TargetAnchorable>
-                </uix:NClick.Target>
-                <uix:NClick.VerifyOptions>
-                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
-                    <uix:VerifyExecutionOptions.Retry>
-                      <InArgument x:TypeArguments="x:Boolean" />
-                    </uix:VerifyExecutionOptions.Retry>
-                    <uix:VerifyExecutionOptions.Timeout>
-                      <InArgument x:TypeArguments="x:Double" />
-                    </uix:VerifyExecutionOptions.Timeout>
-                  </uix:VerifyExecutionOptions>
-                </uix:NClick.VerifyOptions>
-              </uix:NClick>
-              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Change Status'" sap:VirtualizedContainerService.HintSize="615,225" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
-                <uix:NClick.Target>
-                  <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="4a532883-0aaa-423b-8256-19b8bfd82b95" ContentHash="P_1BY_vGcEW7oRMQHrhvqA" CvTextArea="1641, 378, 87, 15" CvTextArgument="Change Status" CvType="Text" DesignTimeRectangle="1636, 373, 235, 24" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Change Status' parentid='id_root_2_2_2' tag='A' type='' class='dropdown-item rounded text-primary py-0 py-md-05 px-10 text-truncate' check:innerText='Change Status' /&gt;" Guid="4d8b4761-c1d4-4a6b-892c-0f0cd810ef84" InformativeScreenshot="de107dc721eb262f929218d221fd521c.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/EglVEBX84EunKxz47iRvGw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
-                    <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                        <uix:Target CVScreenId="4a532883-0aaa-423b-8256-19b8bfd82b95" CvTextArea="1641, 378, 87, 15" CvTextArgument="Change Status" CvType="Text" DesignTimeRectangle="1643, 377, 85, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Change Status' parentid='id_root_2_2_2' tag='SPAN' type='' class='' check:innerText='Change Status' /&gt;" Guid="f1460ad3-1d90-451c-96c1-f0db260ee328" SearchSteps="FuzzySelector, CV" />
-                      </scg:List>
-                    </uix:TargetAnchorable.Anchors>
-                  </uix:TargetAnchorable>
-                </uix:NClick.Target>
-                <uix:NClick.VerifyOptions>
-                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
-                    <uix:VerifyExecutionOptions.Retry>
-                      <InArgument x:TypeArguments="x:Boolean" />
-                    </uix:VerifyExecutionOptions.Retry>
-                    <uix:VerifyExecutionOptions.Timeout>
-                      <InArgument x:TypeArguments="x:Double" />
-                    </uix:VerifyExecutionOptions.Timeout>
-                  </uix:VerifyExecutionOptions>
-                </uix:NClick.VerifyOptions>
-              </uix:NClick>
+              <ui:RetryScope DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="615,708" sap2010:WorkflowViewState.IdRef="RetryScope_2" NumberOfRetries="3" RetryInterval="00:00:03">
+                <ui:RetryScope.ActivityBody>
+                  <ActivityAction>
+                    <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="416,501" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Fee Actions'" sap:VirtualizedContainerService.HintSize="382,225" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="1d41daf4-3857-4657-8f39-4c0334c7d236" ContentHash="xzrHnPRir0Kz94O1SJ4cbw" CvElementArea="1614, 248, 274, 29" CvType="InputBox" DesignTimeRectangle="1617, 250, 272, 25" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='                                      Fee Actions                              ' parentid='id_root_2_2_2' tag='BUTTON' type='button' class='dropdown-toggle btn btn-block clientactionbar23 btn-secondary actions-button' check:innerText='Fee Actions' /&gt;" Guid="01b69555-928a-485f-b2f5-011c946418e7" InformativeScreenshot="b1e0f1d57f03f210e19e3bb89d7b882b.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/L9-VI2yUXkOXzwKsNImrzg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="1d41daf4-3857-4657-8f39-4c0334c7d236" CvElementArea="1614, 248, 274, 29" CvType="InputBox" DesignTimeRectangle="1631, 254, 206, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                     Fee Actions                 ' parentid='id_root_2_2_2' tag='DIV' type='' class='w-100 text-truncate text-left' check:innerText='Fee Actions' /&gt;" Guid="949c8f59-a06b-4e2f-bd3b-44d73f3cbbb5" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                        <uix:NClick.VerifyOptions>
+                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionOptions.Retry>
+                            <uix:VerifyExecutionOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionOptions.Timeout>
+                          </uix:VerifyExecutionOptions>
+                        </uix:NClick.VerifyOptions>
+                      </uix:NClick>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Change Status'" sap:VirtualizedContainerService.HintSize="382,216" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="4a532883-0aaa-423b-8256-19b8bfd82b95" ContentHash="P_1BY_vGcEW7oRMQHrhvqA" CvTextArea="1641, 378, 87, 15" CvTextArgument="Change Status" CvType="Text" DesignTimeRectangle="1636, 373, 235, 24" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Change Status' parentid='id_root_2_2_2' tag='A' type='' class='dropdown-item rounded text-primary py-0 py-md-05 px-10 text-truncate' check:innerText='Change Status' /&gt;" Guid="4d8b4761-c1d4-4a6b-892c-0f0cd810ef84" InformativeScreenshot="de107dc721eb262f929218d221fd521c.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/EglVEBX84EunKxz47iRvGw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="4a532883-0aaa-423b-8256-19b8bfd82b95" CvTextArea="1641, 378, 87, 15" CvTextArgument="Change Status" CvType="Text" DesignTimeRectangle="1643, 377, 85, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Change Status' parentid='id_root_2_2_2' tag='SPAN' type='' class='' check:innerText='Change Status' /&gt;" Guid="f1460ad3-1d90-451c-96c1-f0db260ee328" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                        <uix:NClick.VerifyOptions>
+                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionOptions.Retry>
+                            <uix:VerifyExecutionOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionOptions.Timeout>
+                          </uix:VerifyExecutionOptions>
+                        </uix:NClick.VerifyOptions>
+                      </uix:NClick>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:RetryScope.ActivityBody>
+                <ui:RetryScope.Condition>
+                  <ActivityFunc x:TypeArguments="x:Boolean" />
+                </ui:RetryScope.Condition>
+              </ui:RetryScope>
               <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save(2)'" sap:VirtualizedContainerService.HintSize="615,218" sap2010:WorkflowViewState.IdRef="NClick_13" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9553d414-22a8-4fd3-8720-b000a6e8ba7c" Version="V4">
                 <uix:NClick.Target>
                   <uix:TargetAnchorable BrowserURL="office.gb.intelliflo.net/ui-io/nio/clientfees/25005669/viewrecord/14120523" CVScreenId="6c0ed05f-f145-436e-ac37-050b6c2bd7ab" ContentHash="ss6YvZLctkOrdweyRSZNJw" CvElementArea="1250, 681, 60, 28" CvTextArea="1266, 688, 29, 12" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="1252, 683, 56, 25" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='id_root_2_2_4_5' tag='A' type='' class='submit button btn button-enabled ' aaname='Save' check:innerText='Save' /&gt;" Guid="f41f76b5-be73-4990-b47f-c45a25aeae76" InformativeScreenshot="cc04ca9f83265ec5d17e15702c28bcaf.png" Reference="GBfOGppOU0OqkJ-NoyYS_Q/a0V14npVH0yAtuCcWq-ghA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;xyqnc8hffjk&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Client - Fee Details | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">

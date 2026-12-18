@@ -2,6 +2,8 @@
   <x:Members>
     <x:Property Name="inStr_IntelliFloNavigateToFeesNew_ClientID" Type="InArgument(x:String)" />
     <x:Property Name="inStr_IntelliFloNavigateToFeesNew_IOBNumber" Type="InArgument(x:String)" />
+    <x:Property Name="inStr_IntelliFloNavigateToFeesNew_ExcelPath" Type="InArgument(x:String)" />
+    <x:Property Name="inStr_IntelliFloNavigateToFeesNew_ExcelSheet" Type="InArgument(x:String)" />
   </x:Members>
   <VisualBasic.Settings>
     <x:Null />
@@ -114,7 +116,7 @@
       <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="IntelliFlo_NavigateToFeesNew" sap:VirtualizedContainerService.HintSize="1836,3843" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="IntelliFlo_NavigateToFeesNew" sap:VirtualizedContainerService.HintSize="1836,3878" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="vStr_IntelliFloNavigateToFeesNew_Reference" />
       <Variable x:TypeArguments="x:String" Name="vStr_IntelliFloNavigateToFeesNew_Status" />
@@ -126,20 +128,20 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="IntelliFlo Navite To Fees New" sap:VirtualizedContainerService.HintSize="740,3820" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="IntelliFlo Navite To Fees New" sap:VirtualizedContainerService.HintSize="740,3855" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="706,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;Start IntelliFlo Navigate To Fees New ...&quot;]" />
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Fees" sap:VirtualizedContainerService.HintSize="706,3564" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="93da2b8e-80f4-4c28-b98c-1ff5e43d9ec6" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Fees" sap:VirtualizedContainerService.HintSize="706,3599" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="93da2b8e-80f4-4c28-b98c-1ff5e43d9ec6" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="672,3284" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="672,3319" sap2010:WorkflowViewState.IdRef="Sequence_3">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -159,13 +161,13 @@
                   <InArgument x:TypeArguments="x:Int32">0</InArgument>
                 </Assign.Value>
               </Assign>
-              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[vDT_IntelliFloNavigateToFeesNew_TableExtraction]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="638,2380" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[vDT_IntelliFloNavigateToFeesNew_TableExtraction]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="638,2263" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
                 <ui:ForEachRow.Body>
                   <ActivityAction x:TypeArguments="sd:DataRow">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="604,2184" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="604,2067" sap2010:WorkflowViewState.IdRef="Sequence_4">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -303,7 +305,6 @@
                           </Sequence>
                         </If.Else>
                       </If>
-                      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="570,117" sap2010:WorkflowViewState.IdRef="MessageBox_3" Text="[vStr_IntelliFloNavigateToFeesNew_Reference + &quot; &quot; + vStr_IntelliFloNavigateToFeesNew_Status]" />
                       <If Condition="[vStr_IntelliFloNavigateToFeesNew_Status = &quot;Due&quot; Or vStr_IntelliFloNavigateToFeesNew_Status = &quot;Payment Received&quot;]" sap:VirtualizedContainerService.HintSize="570,529" sap2010:WorkflowViewState.IdRef="If_2">
                         <If.Then>
                           <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,279" sap2010:WorkflowViewState.IdRef="Sequence_7">
@@ -337,7 +338,7 @@
                   </ActivityAction>
                 </ui:ForEachRow.Body>
               </ui:ForEachRow>
-              <If Condition="[vInt_NavigateToFeesNew_Flag &gt; 0]" sap:VirtualizedContainerService.HintSize="638,425" sap2010:WorkflowViewState.IdRef="If_3">
+              <If Condition="[vInt_NavigateToFeesNew_Flag &gt; 0]" sap:VirtualizedContainerService.HintSize="450,577" sap2010:WorkflowViewState.IdRef="If_3">
                 <If.Then>
                   <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_9">
                     <sap:WorkflowViewStateService.ViewState>
@@ -348,12 +349,24 @@
                   </Sequence>
                 </If.Then>
                 <If.Else>
-                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,350" sap2010:WorkflowViewState.IdRef="Sequence_10">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
+                    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="365_Excel_ExecutionReport - Invoke Workflow File (Apps\365\Excel\365_Excel_ExecutionReport.xaml)" sap:VirtualizedContainerService.HintSize="382,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Apps\365\Excel\365_Excel_ExecutionReport.xaml">
+                      <ui:InvokeWorkflowFile.Arguments>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelPath">[inStr_IntelliFloNavigateToFeesNew_ExcelPath]</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelSheet">[inStr_IntelliFloNavigateToFeesNew_ExcelSheet]</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Status">Fail</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Comment">No Due/Payment Items</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ActionRequired">Business Rule Exception</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ClientID">[inStr_IntelliFloNavigateToFeesNew_ClientID]</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_IOBNumber">[inStr_IntelliFloNavigateToFeesNew_IOBNumber]</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_NewOAC">N.A</InArgument>
+                      </ui:InvokeWorkflowFile.Arguments>
+                    </ui:InvokeWorkflowFile>
                     <Throw Exception="[new BusinessRuleException(&quot;No Due/Payment Items&quot;)]" sap:VirtualizedContainerService.HintSize="382,113" sap2010:WorkflowViewState.IdRef="Throw_2" />
                   </Sequence>
                 </If.Else>

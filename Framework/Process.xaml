@@ -95,7 +95,7 @@
       <AssemblyReference>System.Linq.Expressions</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " DisplayName="Process" sap:VirtualizedContainerService.HintSize="1282,1141" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " DisplayName="Process" sap:VirtualizedContainerService.HintSize="976,1142" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="vStr_Process_SearchClientURL" />
     </Sequence.Variables>
@@ -106,24 +106,26 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Log Message Process Start" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Started Process&quot;]" />
-    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aStr_IntelliFloURL_SearchClient" CacheStrategy="None" DisplayName="Get Intelliflo URL Search to Client" FolderPath="Wren Sterling/Ongoing Feea" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="aStr_IntelliFloURL_SearchClient" CacheStrategy="None" DisplayName="Get Intelliflo URL Search to Client" FolderPath="Wren Sterling/Ongoing Fees" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
       <ui:GetRobotAsset.Value>
         <OutArgument x:TypeArguments="x:String">[vStr_Process_SearchClientURL]</OutArgument>
       </ui:GetRobotAsset.Value>
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:GetRobotAsset>
-    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="IntelliFlo_NavigateToFeesNew - Invoke Workflow File (Apps\Intelliflo\IntelliFlo_NavigateToFeesNew.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_5" UnSafe="False" WorkflowFileName="Apps\Intelliflo\IntelliFlo_NavigateToFeesNew.xaml">
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="IntelliFlo_NavigateToFeesNew - Invoke Workflow File (Apps\Intelliflo\IntelliFlo_NavigateToFeesNew.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_10" UnSafe="False" WorkflowFileName="Apps\Intelliflo\IntelliFlo_NavigateToFeesNew.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_IntelliFloNavigateToFeesNew_ClientID">[in_TransactionItem.SpecificContent("Client_ID").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_IntelliFloNavigateToFeesNew_IOBNumber">[in_TransactionItem.SpecificContent("IOB_Number").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_IntelliFloNavigateToFeesNew_ExcelPath">[in_Config("vStr_ExecutionReportPath").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_IntelliFloNavigateToFeesNew_ExcelSheet">[in_Config("vStr_ExecutionReportSheet").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
-    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="intelliflo_NavigateToFees - Invoke Workflow File (Apps\Intelliflo\intelliflo_NavigateToFees.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Apps\Intelliflo\intelliflo_NavigateToFees.xaml">
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="intelliflo_NavigateToFees - Invoke Workflow File (Apps\Intelliflo\intelliflo_NavigateToFees.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_11" UnSafe="False" WorkflowFileName="Apps\Intelliflo\intelliflo_NavigateToFees.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <scg:Dictionary x:TypeArguments="x:String, Argument" />
       </ui:InvokeWorkflowFile.Arguments>
@@ -133,20 +135,21 @@
         <InArgument x:TypeArguments="x:String" x:Key="inStr_IntellifloNavigateToRelatedPlans_IOBNumber">[in_TransactionItem.SpecificContent("IOB_Number").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_IntellifloNavigateToRelatedPlans_NewOAC">[in_TransactionItem.SpecificContent("NewOAC").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_IntellifloNavigateToRelatedPlans_ClientID">[in_TransactionItem.SpecificContent("Client_ID").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_IntellifloNavigateToRelatedPlans_ExcelPath">[in_Config("vStr_ExecutionReportPath").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_IntellifloNavigateToRelatedPlans_ExcelSheet">[in_Config("vStr_ExecutionReportSheet").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
-    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="365_Excel_ExecutionReport - Invoke Workflow File (Apps\365\Excel\365_Excel_ExecutionReport.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="Apps\365\Excel\365_Excel_ExecutionReport.xaml">
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="365_Excel_ExecutionReport - Invoke Workflow File (Apps\365\Excel\365_Excel_ExecutionReport.xaml)" sap:VirtualizedContainerService.HintSize="416,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="Apps\365\Excel\365_Excel_ExecutionReport.xaml">
       <ui:InvokeWorkflowFile.Arguments>
-        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelPath" />
-        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelSheet" />
-        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Status" />
-        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Comment" />
-        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ActionRequired" />
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelPath">[in_Config("vStr_ExecutionReportPath").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ExcelSheet">[in_Config("vStr_ExecutionReportSheet").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Status">Successful</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_Comment">N.A</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ActionRequired">N.A</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_ClientID">[in_TransactionItem.SpecificContent("Client_ID").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_IOBNumber">[in_TransactionItem.SpecificContent("IOB_Number").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="inStr_ExcelExecutionReport_NewOAC">[in_TransactionItem.SpecificContent("NewOAC").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
-    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;ok&quot;]" />
   </Sequence>
 </Activity>

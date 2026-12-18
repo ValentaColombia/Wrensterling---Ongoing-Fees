@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gHmFbSmY5EC06VinwEYBBA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="office.gb.intelliflo.net/ui-io/nio/Plan/27265898/ViewLinkedFees/49263720" CVScreenId="1c51c55d-e9c5-41ec-98ca-32358b38ff9e" CvElementArea="816, 380, 535, 28" CvType="InputBox" DesignTimeRectangle="815, 381, 536, 26" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl id='FeeModelId' tag='SELECT' type='' class='width200px form-control ' aaname='Fee Model Name:' /&gt;" Guid="17568bfd-55aa-4d1f-9991-4218d98dd99e" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='{&amp;quot;salemove&amp;quot;:{&amp;quot;tab_ids&amp;quot;:{&amp;quot;5tjxszceqgg&amp;quot;:&amp;quot;alive&amp;quot;},&amp;quot;visitor_priority&amp;quot;:&amp;quot;low&amp;quot;}}' title='Fees | intelliflo office' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1c51c55d-e9c5-41ec-98ca-32358b38ff9e" CvTextArea="700, 386, 101, 12" CvTextArgument="Fee Model Name:" CvType="Text" DesignTimeRectangle="551, 381, 264, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl aaname='Fee Model Name:' parentid='FeeContainer' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='frame1' tag='IFRAME' /&gt;&lt;webctrl aaname='Fee Model Name:' parentid='FeeContainer' tag='LABEL' type='' class='' check:innerText='Fee Model Name:' /&gt;" Guid="f10b186e-2cfd-40b8-9509-f11845da4554" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1fbe55593d68880808c602a57c23d44f.png" xmlns="">0O4TTEikpw06OdOajkZmKNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
